@@ -59,15 +59,17 @@ Detalle completo: [`reference/deliverables-checklist.md`](reference/deliverables
 
 ## Timeline backwards desde T-0
 
-| Día | Hito | Responsable |
-|-----|------|-------------|
-| T-7 | Outline aprobado | Instructor + Danny |
+| Día | Hito | Quién participa |
+|-----|------|-----------------|
+| T-7 | Outline aprobado | Instructor + Danny + Andrés Caicedo |
 | T-5 | Draft contenido | Instructor |
-| T-72h | Review con Danny | Instructor |
-| **T-48h** | **Entrega a Andrea** | **Instructor → Andrea** |
+| T-72h | Review de contenido (lock) | Instructor + Danny + Andrés Caicedo |
+| **T-48h** | **Entrega del paquete a Andrea** | **Instructor → Andrea** |
 | T-24h | Repo público live | Instructor |
 | T-3h | Material en Circle | Andrea |
-| T-0 | Clase | Instructor + Danny |
+| T-0 | Clase | Instructor (+ Danny si aplica) |
+
+> **Andrea agenda las dos sesiones de revisión** (T-7 y T-72h). Tú no coordinas calendarios — le escribes con tu disponibilidad y ella encaja los slots.
 
 Detalle: [`reference/timeline.md`](reference/timeline.md)
 

@@ -21,20 +21,22 @@ Outline  Draft   Review   Andrea   Repo   Circle  Clase
 ### T-7 días — Outline aprobado
 
 **Qué hacer:**
-- Conversa con Danny sobre los objetivos de aprendizaje específicos
-- Define los 5-7 bloques principales del contenido
+- Sesión de revisión con Danny y Andrés Caicedo (Director de Tribu iA Engineering)
+- Define junto a ellos los objetivos de aprendizaje específicos
+- Acuerden los 5-7 bloques principales del contenido
 - Define el ejercicio práctico (si aplica) y su entregable
 - Identifica el lugar de tu estación en el journey de 12 estaciones
 
-**Entregable:** documento corto (1-2 páginas) con:
+**Entregable previo a la sesión** (lo llevas tú): documento corto (1-2 páginas) con:
 - Nombre oficial de la estación
 - Audiencia y prerequisitos
-- 3-5 objetivos de aprendizaje
+- 3-5 objetivos de aprendizaje propuestos
 - Agenda minuto-a-minuto preliminar
 - Tarea de la estación (lo que entregan para la siguiente)
 - Conexiones con estaciones previas y siguientes
 
-**Quién:** tú (instructor) + revisión con Danny
+**Quién participa:** instructor + Danny + Andrés Caicedo
+**Quién agenda la sesión:** **Andrea** (le escribes con tu disponibilidad y ella coordina los calendarios)
 
 ---
 
@@ -49,14 +51,16 @@ Outline  Draft   Review   Andrea   Repo   Circle  Clase
 
 ---
 
-### T-72h — Review con Danny / Lock de contenido
+### T-72h — Review de contenido / Lock
 
 **Qué hacer:**
-- Sesión 30-60 min con Danny revisando los slides
-- Sesión 30 min revisando el manual
+- Sesión 60-90 min con Danny y Andrés Caicedo revisando slides y manual
 - Lock del contenido: después de este punto solo cambios cosméticos
 
-**Por qué importa:** Si haces cambios estructurales después de T-72h, no llegas a T-48h.
+**Quién participa:** instructor + Danny + Andrés Caicedo
+**Quién agenda la sesión:** Andrea (la coordina con anticipación junto a la sesión T-7)
+
+**Por qué importa:** si haces cambios estructurales después de T-72h, no llegas a T-48h.
 
 ---
 

@@ -6,7 +6,12 @@ Los tres destinos donde va el material, en orden de criticidad.
 
 ## 1. Paquete a Andrea (T-48h) — **el más importante**
 
-Andrea sube el material a Circle. Si no tiene tu paquete completo 48 horas antes, la clase arranca sin material publicado.
+**El rol de Andrea en el proceso:**
+
+- **Antes de tu clase:** Andrea agenda las dos sesiones de revisión (T-7 outline y T-72h lock de contenido) con Danny y Andrés Caicedo. Apenas confirmes la fecha de tu estación, escríbele a Andrea con tu disponibilidad.
+- **En T-48h:** Andrea recibe tu paquete final y lo sube a Circle.
+
+Si no tiene tu paquete completo 48 horas antes, la clase arranca sin material publicado.
 
 **Entrega vía Slack o email a Andrea:**
 

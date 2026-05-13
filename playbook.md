@@ -53,14 +53,16 @@ How-to detallado: [`how-to/`](how-to/)
 ## 4. Backwards planning desde tu clase
 
 ```
-T-7   Outline aprobado por Danny
+T-7   Outline aprobado en sesión con Danny + Andrés Caicedo
 T-5   Draft de contenido (deck en orden, manual MD redactado)
-T-72h Review con Danny — lock de contenido
+T-72h Review de contenido con Danny + Andrés Caicedo — lock
 T-48h ✉️  Entrega a Andrea: 2 PDFs + texto Circle + texto anuncio
 T-24h 🟢  Repo público mergeado a main
 T-3h  📚  Material publicado en Circle (lo hace Andrea)
 T-0   🎤  Clase
 ```
+
+**Sesiones de revisión (T-7 y T-72h):** las agenda **Andrea**. No tienes que coordinar tú con los calendarios de Danny y Andrés — escríbele a Andrea con tu disponibilidad apenas confirmes la fecha de tu clase, y ella encaja las dos sesiones (outline + lock de contenido) en los slots que funcionen para los tres.
 
 Detalle: [`reference/timeline.md`](reference/timeline.md)
 
