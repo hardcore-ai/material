@@ -110,6 +110,19 @@ Si entregas tarde, Andrea queda apretada o el material no sale a tiempo.
 
 Estás en zoom, prendes cámara, abres el deck. El material lleva 3 horas disponible para los estudiantes que lo quisieron revisar.
 
+**Estructura de agenda obligatoria (clase de 2 horas):**
+
+```
+00:00 - 00:10   Apertura + dinámica de pares
+00:10 - 01:10   Teoría / contenido principal (60 min)
+01:10 - 01:15   Break corto
+01:15 - 01:45   Práctica + 30 min de espacio de conversación ←  no negociable
+01:45 - 01:55   Cierre con tarea + meta-pregunta
+01:55 - 02:00   Anuncios / próximos pasos
+```
+
+El bloque de **30 min de espacio de conversación** es un requerimiento del programa, no opcional. Ver [`../how-to/06-espacio-de-conversacion.md`](../how-to/06-espacio-de-conversacion.md) para tácticas concretas y justificación basada en data de tutorías previas.
+
 ---
 
 ## Variante: estaciones bonus (jueves)

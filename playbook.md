@@ -68,13 +68,32 @@ Detalle: [`reference/timeline.md`](reference/timeline.md)
 
 ---
 
-## 5. Si es tu primera vez
+## 5. Requerimiento operacional: 30 min de espacio de conversación
+
+**No negociable en cada clase formal.**
+
+Cada clase debe incluir al menos **30 minutos contiguos** (idealmente alrededor de la práctica) donde los estudiantes generen conversación abierta: que pregunten fuera del guión, intercambien experiencias, comenten sin que el instructor avance el contenido.
+
+**No es "Q&A si queda tiempo".** Es un bloque diseñado, con tácticas concretas:
+
+- "Déjame contarte mi caso" — 3-4 estudiantes pre-seleccionados comparten contexto en 2 min, tú respondes corto y generalizas al grupo
+- Cross-pollination inducida — "¿alguien más ha enfrentado algo parecido?" ANTES de responder tú
+- Demo en vivo con falla deliberada
+- Cierre con meta-pregunta: "¿qué se llevan?"
+
+**Justificación:** la tutoría del 12 de mayo (José Alanya facilitando) generó el feedback más alto de la cohorte hasta la fecha. La razón no fue el contenido — fue el dinamismo conversacional, los momentos de cross-pollination y la personalización al caso de cada estudiante. Los estudiantes mejoraron sus entregables **mientras escuchaban a otros**.
+
+Detalle completo, evidencia verbatim y tácticas paso-a-paso: [`how-to/06-espacio-de-conversacion.md`](how-to/06-espacio-de-conversacion.md)
+
+---
+
+## 6. Si es tu primera vez
 
 Lee [`quickstart.md`](quickstart.md) — es un walk-through de 30 min usando Estación 2 como referencia. Te ahorra horas.
 
 ---
 
-## 6. Si algo se rompe
+## 7. Si algo se rompe
 
 - **Pregunta antes de improvisar.** El sistema existe para que todos los estudiantes reciban la misma experiencia visual y operativa.
 - Si tienes que romper convención (por ejemplo, una estación práctica sin manual del estudiante), valídalo con Danny **antes** de empezar a producir.

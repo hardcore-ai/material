@@ -1,0 +1,39 @@
+00:40:42	isaac Ramirez:	danny y vs code? frente a lo que mencionas
+00:45:06	Dario Arteaga Villalba:	con obsidian ?
+00:45:56	Jose Alanya:	Reacted to "con obsidian ?" with 👌
+00:52:46	Diego Gomez:	Danny, el prompt que sugieres para los 3 expertos mundiales como es ? Mas o menos entendí que después de co-crear un primer borrador con IA usar: “convoca 3 expertos mundiales en este tema y dame feedback?”
+00:55:22	Sebastian Jaramillo:	Replying to "Danny, el prompt que..."
+
+Convoca a tres expertos de clase mundial en [tema específico]. Cada experto debe representar una perspectiva distinta y complementaria (por ejemplo: académico/investigador, practitioner/operador, y estratega/visionario).
+Para cada experto:
+Define brevemente su perfil (nombre ficticio, background, logros relevantes).
+Expón su enfoque o marco mental frente al problema.
+00:55:24	Sebastian Jaramillo:	Replying to "Danny, el prompt que..."
+
+Luego, haz que los tres expertos analicen la siguiente idea/propuesta:
+"[describe aquí tu idea, proyecto o problema]"
+Estructura la respuesta así:
+Feedback individual de cada experto:
+Qué ven sólido o prometedor
+Qué riesgos o debilidades identifican
+Qué mejorarían o harían diferente
+Debate entre expertos:
+En qué están de acuerdo
+En qué discrepan y por qué
+Qué supuestos están cuestionando
+Síntesis final:
+Principales insights accionables
+Recomendaciones prioritarias
+Próximos pasos concretos
+Extra (opcional pero recomendado):
+Qué haría cada experto si tuviera que ejecutar esto con recursos limitados
+Errores comunes a evitar en este tipo de proyectos
+Sé crítico, específico y evita generalidades. Prioriza recomendaciones prácticas y aplicables.
+00:56:02	Sebastian Jaramillo:	Replying to "Danny, el prompt que..."
+
+Expertos mundiales jajaja bueno se puede hacer mas cortico
+00:56:39	Diego Gomez:	Reacted to "Convoca a tres exper..." with 👍
+00:56:50	Diego Gomez:	Reacted to "Luego, haz que los t..." with 👍
+01:50:15	Jose Alanya:	Replying to "Danny, el prompt que..."
+
+https://claude.com/blog/how-ai-helps-break-cost-barrier-cobol-modernization

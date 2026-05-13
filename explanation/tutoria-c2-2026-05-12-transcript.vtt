@@ -1,0 +1,3762 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:02.000
+hardcore.ai.30x. cs: Sprd como un embudo.
+
+2
+00:00:02.190 --> 00:00:13.600
+hardcore.ai.30x. cs: Hacemos un una especie de embudo que vas a sacar el M V. P. ¿que es lo que vas a construir en las 4 semanas. Pero esencialmente, el product Vision Board es el todo.
+
+3
+00:00:13.820 --> 00:00:14.480
+Maritza Arias: Okay.
+
+4
+00:00:14.660 --> 00:00:19.300
+hardcore.ai.30x. cs: Listo. Bien, Perfecto. Eso está ahí.
+
+5
+00:00:19.670 --> 00:00:21.180
+hardcore.ai.30x. cs: Bueno, chicos antes.
+
+6
+00:00:21.180 --> 00:00:22.520
+Francisco Murcia: Yo tengo otra pregunta.
+
+7
+00:00:22.840 --> 00:00:23.890
+hardcore.ai.30x. cs: Ajá adelante.
+
+8
+00:00:24.230 --> 00:00:31.040
+Francisco Murcia: Disculpa. Gracias. David, Bueno, pues yo estoy haciendo un módulo
+
+9
+00:00:31.460 --> 00:00:35.819
+Francisco Murcia: para la plataforma de la empresa en que trabajo.
+
+10
+00:00:35.960 --> 00:00:36.450
+hardcore.ai.30x. cs: Sí.
+
+11
+00:00:36.450 --> 00:00:43.849
+Francisco Murcia: Es algo que ya hemos definido bastante con el área de procura.
+
+12
+00:00:44.560 --> 00:00:50.769
+Francisco Murcia: Ya tenemos un un documento establecido con todo el flujo, inclusive
+
+13
+00:00:51.340 --> 00:00:56.010
+Francisco Murcia: inclusive se elaboró que era el mismo Claudio y
+
+14
+00:00:56.500 --> 00:01:07.080
+Francisco Murcia: se hizo un un prototipo de de la interfaz Con Claude, también simulando como parte del funcionamiento.
+
+15
+00:01:08.060 --> 00:01:13.499
+Francisco Murcia: Y entonces digamos que ya están claras muchas cosas y muchos pasos.
+
+16
+00:01:14.040 --> 00:01:17.440
+Francisco Murcia: El punto es que esto se tiene que acoplar
+
+17
+00:01:17.940 --> 00:01:25.860
+Francisco Murcia: a los datos que ya existen a la base de datos, a la plataforma, a la arquitectura que ya existe hoy en día
+
+18
+00:01:26.160 --> 00:01:37.760
+Francisco Murcia: Entonces, Pues también, aparte de todos los documentos que toca, pro pues proveerle a al L M para
+
+19
+00:01:37.960 --> 00:01:42.120
+Francisco Murcia: que pueda generar la solución, también tendría que
+
+20
+00:01:42.860 --> 00:01:48.950
+Francisco Murcia: sacar como los esquemas de tablas de la base de datos que va a utilizar la solución
+
+21
+00:01:49.560 --> 00:01:53.730
+Francisco Murcia: junto con la arquitectura que tenemos actualmente para que
+
+22
+00:01:54.220 --> 00:02:01.770
+Francisco Murcia: Claudio entienda todo el contexto y así pueda generar la solución acorde o
+
+23
+00:02:02.450 --> 00:02:03.979
+Francisco Murcia: o como se haría en ese caso.
+
+24
+00:02:04.510 --> 00:02:12.780
+hardcore.ai.30x. cs: Bien per buenísima la pregunta con eso, porque al a la mitad de todos ustedes le van a enfrentar esa situación también
+
+25
+00:02:13.410 --> 00:02:21.350
+hardcore.ai.30x. cs: en este momento no nos vamos a enfocar en los detalles de integración del Bronfield.
+
+26
+00:02:21.920 --> 00:02:24.330
+hardcore.ai.30x. cs: Conectarnos con lo que ya está hecho.
+
+27
+00:02:24.980 --> 00:02:32.020
+hardcore.ai.30x. cs: Pero, evidentemente, si lo vamos a hacer a partir de la cuarta sesión.
+
+28
+00:02:32.580 --> 00:02:41.520
+hardcore.ai.30x. cs: en la cuarta, estación cuarta y quinta es en donde se va a definir temas de arquitectura, temas de dominio de negocio.
+
+29
+00:02:41.670 --> 00:02:48.960
+hardcore.ai.30x. cs: temas de infraestructura existente. Y entonces allí es donde ustedes van a meter todos esos detalles, porque
+
+30
+00:02:49.270 --> 00:03:04.399
+hardcore.ai.30x. cs: es absolutamente indispensable que haya una integración completa con todo lo que ustedes ya tienen, toda esa especificación, la van a sacar ahí. Por eso la estad, esas estaciones, se llama definiendo el qué, una y la otra es definiendo el cómo
+
+31
+00:03:04.740 --> 00:03:09.880
+hardcore.ai.30x. cs: en la de definiendo el cómo es donde se definen todas esas
+
+32
+00:03:10.010 --> 00:03:25.499
+hardcore.ai.30x. cs: la columna vertebral de especificación técnica, lo que va a gobernar el proyecto va a decir esa infraestructura la que tenemos te vas a conectar aquí. Estos son los esquemas de las bases de datos que con las que vamos a trabajar, etcétera. O sea, eso lo vamos a hacer. No, no ahorita.
+
+33
+00:03:25.510 --> 00:03:34.470
+hardcore.ai.30x. cs: En este momento estamos todavía a más de alto nivel. Estamos entendiendo el porqué queremos resolver ese problema listo.
+
+34
+00:03:34.910 --> 00:03:43.080
+hardcore.ai.30x. cs: O sea, en este momento Francisco Si viste en el documento, hay información sobre oiga.
+
+35
+00:03:43.510 --> 00:03:46.810
+hardcore.ai.30x. cs: Yo necesito saber por qué es importante esto para la compañía.
+
+36
+00:03:47.050 --> 00:03:51.600
+hardcore.ai.30x. cs: qué métricas tiene, cuál es el impacto de resolverlo.
+
+37
+00:03:52.840 --> 00:04:04.080
+hardcore.ai.30x. cs: Eso es absolutamente esencial. Ese es el cambio de mentalidad. Ahora no vamos nosotros a construir lo que nos manden en la compañía como un requerimiento en un documento y titititititi, y hacerlo no
+
+38
+00:04:04.220 --> 00:04:12.279
+hardcore.ai.30x. cs: Precisamente se trata de entender el por qué detrás de eso y qué aguja se mueve en la compañía, si es que yo lo implemento.
+
+39
+00:04:13.620 --> 00:04:26.300
+hardcore.ai.30x. cs: Entonces, 1, como ingeniero, un desarrollador se empieza a acercar más al negocio y al dolor. Y cuando eso pasa cuando cuando el desarrollador se el ingeniero
+
+40
+00:04:26.870 --> 00:04:33.269
+hardcore.ai.30x. cs: empieza a acercarse al negocio, y entenderlo, se van a dar cuenta que sucede magia
+
+41
+00:04:33.780 --> 00:04:39.620
+hardcore.ai.30x. cs: porque de pronto empiezan a florecer ideas, pero espérese. Entonces, ¿por qué estamos haciendo esto así?
+
+42
+00:04:40.650 --> 00:04:46.260
+hardcore.ai.30x. cs: O sea, lo que habría que hacer. Es más bien esto. Y esto, y es lo interesante.
+
+43
+00:04:47.520 --> 00:04:48.270
+hardcore.ai.30x. cs: Sí.
+
+44
+00:04:48.890 --> 00:04:51.680
+hardcore.ai.30x. cs: Bien, Isaac.
+
+45
+00:04:53.940 --> 00:05:00.420
+isaac Ramirez: Dani, ¿Cómo estás? Dani: Tengo una pregunta. ¿es que a mí me pasa un poco. O sea, como que estoy
+
+46
+00:05:00.420 --> 00:05:22.370
+isaac Ramirez: leyendo todo el Visum World. Y y siento que tengo que irme de atrás para adelante porque digamos que yo tengo un producto ahorita. Estoy cerrando un M. V. P: Sí, Entonces claro, tengo que darle como esta estructura que que ustedes nos están como guiando, porque pues yo no soy desarrollador. Digamos que yo soy ingeniero mecánico, pues digamos que he armado algo con Claude y digamos que ya tiene un buen, muy buena pinta.
+
+47
+00:05:22.370 --> 00:05:26.329
+isaac Ramirez: Y pues, con esta estructura cambiaré un poco lo que he venido haciendo.
+
+48
+00:05:26.660 --> 00:05:27.060
+hardcore.ai.30x. cs: Y yo.
+
+49
+00:05:27.060 --> 00:05:28.590
+isaac Ramirez: Muchísimos años.
+
+50
+00:05:28.590 --> 00:05:34.970
+hardcore.ai.30x. cs: Mi recomendación es que lo rehagas arranques de 0.
+
+51
+00:05:35.620 --> 00:05:36.390
+isaac Ramirez: Okay.
+
+52
+00:05:36.390 --> 00:05:41.959
+hardcore.ai.30x. cs: No te pongas a modificar lo que tienes. Mi recomendación, si es que estás avanzando ya en un M. V. P:
+
+53
+00:05:42.010 --> 00:05:58.060
+hardcore.ai.30x. cs: Aprovecha que ya has avanzado un terreno en cuanto a la especificación, en cuanto al por qué quieres construir eso, Pero mete toda esa información de contexto al sistema que estás construyendo. O sea, todo esto que está pasando. Créatelo Production World completo.
+
+54
+00:05:58.110 --> 00:06:02.430
+hardcore.ai.30x. cs: porque eso le va a dar contexto a todo lo demás. Yo te aseguro.
+
+55
+00:06:02.700 --> 00:06:09.260
+hardcore.ai.30x. cs: Yo te aseguro que eventualmente te vas vas a perdón, escucha bien.
+
+56
+00:06:09.540 --> 00:06:10.440
+isaac Ramirez: Sí, te escuchamos.
+
+57
+00:06:10.440 --> 00:06:17.779
+hardcore.ai.30x. cs: Listo, te aseguro que eventualmente, este mismo sistema te va a decir: oiga Mire esto que no había visto.
+
+58
+00:06:18.670 --> 00:06:25.770
+hardcore.ai.30x. cs: Estás dando mucho contexto. Y luego de eso, te vas a dar cuenta que el código que hiciste
+
+59
+00:06:26.050 --> 00:06:30.810
+hardcore.ai.30x. cs: sí, pues realmente, o sea, no es que sea algo
+
+60
+00:06:31.510 --> 00:06:44.860
+hardcore.ai.30x. cs: escalable, no algo que tú después le puedas agregar un fitur fácil. Así que esa es mi sugerencia concéntrate en en seguir el programa y completo listo.
+
+61
+00:06:45.220 --> 00:06:46.330
+isaac Ramirez: Dale. Dani Gracias.
+
+62
+00:06:46.520 --> 00:06:47.730
+hardcore.ai.30x. cs: Listo. Marvin.
+
+63
+00:06:48.750 --> 00:06:56.050
+Marvin Roldan: Mi gran problema ha sido como aterrizar la idea a algo menos complejo.
+
+64
+00:06:56.220 --> 00:07:00.350
+Marvin Roldan: como algo más fácil de llevar de acuerdo a lo que queremos realizar.
+
+65
+00:07:00.740 --> 00:07:05.850
+Marvin Roldan: Y es que estoy abordando un tema como de la gestión de.
+
+66
+00:07:06.610 --> 00:07:09.349
+Marvin Roldan: como le explico, cómo la gestión de comunicaciones.
+
+67
+00:07:09.530 --> 00:07:24.399
+Marvin Roldan: Digamos lo que son P. Q Rs y cosas así por el estilo. Entonces, como nosotros manejamos múltiples ecommerce de diferentes países, utilizamos muchas herramientas para poder como obtener esa información. Creo que
+
+68
+00:07:24.570 --> 00:07:29.890
+Marvin Roldan: al momento de querer abordar la idea se está volviendo cada vez más grande y más compleja
+
+69
+00:07:30.010 --> 00:07:32.980
+Marvin Roldan: por la cantidad de, digamos, de
+
+70
+00:07:33.200 --> 00:07:48.540
+Marvin Roldan: de lugares donde se obtiene la información. Si me entiendes, digamos, puede venir por correo electrónico puede venir por Whatsapp. Puede venir manejando como una estructura diferente a como se obtiene la información, y como nosotros pues tenemos ahora mismo son 2 ecommerce, pero en 1 los e commerce tenemos
+
+71
+00:07:48.840 --> 00:07:51.430
+Marvin Roldan: en cantidad de de sites.
+
+72
+00:07:52.180 --> 00:07:55.469
+Marvin Roldan: Entonces, como que creo que tratar de de
+
+73
+00:07:55.720 --> 00:08:02.839
+Marvin Roldan: ajustar la la idea de hacerlo. Lo más simple, pero que sirva es como el mayor problema que he tenido.
+
+74
+00:08:03.120 --> 00:08:04.410
+Marvin Roldan: no abordar todo.
+
+75
+00:08:04.410 --> 00:08:07.650
+hardcore.ai.30x. cs: Listo, Eso les va a pasar a muchos también.
+
+76
+00:08:08.310 --> 00:08:09.050
+Marvin Roldan: Gracias.
+
+77
+00:08:09.050 --> 00:08:11.730
+hardcore.ai.30x. cs: Para poder resolver ese dilema.
+
+78
+00:08:11.860 --> 00:08:15.340
+hardcore.ai.30x. cs: Lo más importante es
+
+79
+00:08:17.970 --> 00:08:25.350
+hardcore.ai.30x. cs: cuantificar el Paint Point y, por lo tanto, el impacto de lo que tú vas a construir
+
+80
+00:08:26.470 --> 00:08:32.789
+hardcore.ai.30x. cs: porque empiezan a aparecer muchas pláticas, ¿no? Pero tú necesitas cortar pláticas, cómo las cortas.
+
+81
+00:08:32.799 --> 00:08:33.169
+Marvin Roldan: Entonces.
+
+82
+00:08:33.169 --> 00:08:53.619
+hardcore.ai.30x. cs: Fácil y multiplicas, impacto por esfuerzo, No, más bien al contrario, es divides impacto sobre el esfuerzo listo.
+
+83
+00:08:53.849 --> 00:08:58.939
+hardcore.ai.30x. cs: El impacto es más grande. El impacto es grande, pero el esfuerzo es más grande.
+
+84
+00:08:59.899 --> 00:09:12.119
+hardcore.ai.30x. cs: pues entonces te va a dar un número más pequeño al final. Así que no es tan chévere, Pero si el impacto es grande y el esfuerzo es más reducido, entonces va a dar un número más grande, ¿cierto?
+
+85
+00:09:13.259 --> 00:09:19.889
+hardcore.ai.30x. cs: Eso usualmente en esas situaciones. Uno lo pone en un cuadrante en donde pone impacto
+
+86
+00:09:20.119 --> 00:09:33.039
+hardcore.ai.30x. cs: impacto arriba vertical y esfuerzo así. Y pone los 4 cuadrantes, y tú te puedes concentrar en los que tienen el mayor impacto con el menor esfuerzo
+
+87
+00:09:34.369 --> 00:09:40.509
+hardcore.ai.30x. cs: listo. Eso se llaman los quick wings o los Low Andy Fritz.
+
+88
+00:09:41.339 --> 00:09:45.139
+hardcore.ai.30x. cs: Y en cuanto a a que tanto estoy haciendo
+
+89
+00:09:45.419 --> 00:09:48.869
+hardcore.ai.30x. cs: y te debes concentrar en esos en este momento?
+
+90
+00:09:51.539 --> 00:09:52.499
+hardcore.ai.30x. cs: Listo?
+
+91
+00:09:55.939 --> 00:10:10.779
+hardcore.ai.30x. cs: Bien, listo. Chicos, ¿Alguien tiene hoy preguntas dudas sobre lo que vimos en las sesiones de nivelación o todas están en relación a lo del Broadwiction Board y los research acotados. Y eso
+
+92
+00:10:15.349 --> 00:10:16.369
+hardcore.ai.30x. cs: Diego.
+
+93
+00:10:17.830 --> 00:10:19.179
+Diego Gomez: Hola, Dani Pues.
+
+94
+00:10:19.330 --> 00:10:27.970
+Diego Gomez: digamos dentro de todo el material que parece muy interesante: Testveluf Beer, Drivendiveloment y el Domen de Saintkin.
+
+95
+00:10:28.180 --> 00:10:32.059
+Diego Gomez: como que siempre me me quedó la pregunta de dónde estaba el tema de
+
+96
+00:10:32.190 --> 00:10:38.399
+Diego Gomez: de de de el espectro y en develo. Entonces, como que quedé con la duda. Así
+
+97
+00:10:38.530 --> 00:10:50.560
+Diego Gomez: pues, como que siempre lo partimos de base y está en todos lados, porque igual en la sección de de Andrés Caicedo estaba o o intencionalmente se omitió. Porque pues lo otro lo reemplaza. Entonces me quedé un poquito ahí con la pregunta de
+
+98
+00:10:50.800 --> 00:10:59.129
+Diego Gomez: dónde está el Spec de Lumen y cómo calza con con estas otras metodologías, pues o o filosofías.
+
+99
+00:11:01.460 --> 00:11:03.869
+hardcore.ai.30x. cs: Tam. Bien, también es una muy buena pregunta.
+
+100
+00:11:06.560 --> 00:11:17.790
+hardcore.ai.30x. cs: El Spect driven Development es como una filosofía que dice que el desarrollo
+
+101
+00:11:18.610 --> 00:11:22.539
+hardcore.ai.30x. cs: que se haga tiene que estar guiado por especificaciones.
+
+102
+00:11:24.180 --> 00:11:29.440
+hardcore.ai.30x. cs: El T D es un filosofía y y más técnica
+
+103
+00:11:29.590 --> 00:11:34.800
+hardcore.ai.30x. cs: que dice que el desarrollo debe estar guiado por pruebas, ¿cierto?
+
+104
+00:11:35.330 --> 00:11:40.619
+hardcore.ai.30x. cs: Bien, en el caso de Spectreven Develment
+
+105
+00:11:40.820 --> 00:11:45.019
+hardcore.ai.30x. cs: hay implementaciones de Frameworks que permiten hacer eso.
+
+106
+00:11:46.140 --> 00:11:53.580
+hardcore.ai.30x. cs: Lo que ustedes van a empezar a ver en la sesión. Número 4 en la estación 4 es justamente
+
+107
+00:11:54.100 --> 00:12:04.140
+hardcore.ai.30x. cs: en práctica espetriment Develoment, porque vamos a empezar a utilizar un framework que se llama It L C, que lo implementa de extremo a extremo.
+
+108
+00:12:04.310 --> 00:12:11.960
+hardcore.ai.30x. cs: Entonces digamos que todo lo que vamos a hacer aquí va a estar conducido Por eso.
+
+109
+00:12:12.430 --> 00:12:16.640
+hardcore.ai.30x. cs: por lo tanto, no te preocupes el.
+
+110
+00:12:16.860 --> 00:12:29.500
+Diego Gomez: Pero entonces ahí es es que un poco, no sé por mi forma de de ser y pensar como que trato de cuadrar todas las piezas. A mí me quedó como la idea de que 1 arranca con la idea de negocio. El vihario es revent nivel
+
+111
+00:12:29.610 --> 00:12:42.010
+Diego Gomez: un poco. Los 3 amigos, el idioma Guerkin te dice esto: ¿Qué debería hacer? Y este desarrollo, o esta idea que debería lograr. Y se habla en en reglas de negocios o de producto listo. Uno llega a eso
+
+112
+00:12:42.240 --> 00:12:45.770
+Diego Gomez: después, 1 de alguna manera pasa
+
+113
+00:12:46.710 --> 00:12:51.769
+Diego Gomez: a decidir cómo lo hace. Y ahí viene el spectrevent devenulment. A decir: mira, yo uso
+
+114
+00:12:51.770 --> 00:13:10.140
+Diego Gomez: este Netflix usó lo que veíamos ayer en infraestructura. Esto esto otro, el test es un poco el que me permite asegurar que no se me desboque el caballo. No se me salga del riel, Digamos como como como la locomotora o el o el arnés, que yo tengo, o sea, que que que vaya bien. Y si hago una refactorización lo tenga bien.
+
+115
+00:13:11.200 --> 00:13:16.100
+Diego Gomez: digamos a así así calzaría todo o o o hay algo ahí que no, no, no está cuadrado.
+
+116
+00:13:16.100 --> 00:13:20.949
+hardcore.ai.30x. cs: Claro que dijiste: mira todo lo que dijiste. Son cuadritos que están aquí arriba.
+
+117
+00:13:21.200 --> 00:13:28.710
+hardcore.ai.30x. cs: Sí. B, D, Todo lo que Comentaste y acá abajo de base, está Speetriving de volumen. Porque.
+
+118
+00:13:28.710 --> 00:13:29.750
+Diego Gomez: Transversal.
+
+119
+00:13:29.750 --> 00:13:34.109
+hardcore.ai.30x. cs: Claro, es transversal, porque en la práctica, Ted B. D. C.
+
+120
+00:13:34.320 --> 00:13:37.050
+hardcore.ai.30x. cs: Representan en especificaciones.
+
+121
+00:13:37.880 --> 00:13:42.890
+Diego Gomez: Ya ya ya o sea, es lo que no lograba calzarlo porque no estaba en el material, pero ya.
+
+122
+00:13:42.890 --> 00:13:48.010
+hardcore.ai.30x. cs: Claro. Es la forma de entenderlo muy bien.
+
+123
+00:13:48.330 --> 00:13:49.620
+hardcore.ai.30x. cs: Por ejemplo.
+
+124
+00:13:50.880 --> 00:13:52.070
+Jairo Marin: Tú dirías qué penas.
+
+125
+00:13:52.470 --> 00:13:53.490
+hardcore.ai.30x. cs: Dale adelante.
+
+126
+00:13:53.490 --> 00:13:57.600
+Jairo Marin: Qué cosas. Lo que pasa es que yo sí estoy un poco perdido. No sé si no.
+
+127
+00:13:59.810 --> 00:14:05.239
+Jairo Marin: pues no he entendido muy bien, es desde la primera parte de cómo hago para
+
+128
+00:14:05.400 --> 00:14:24.379
+Jairo Marin: comenzar a utilizar Cloud. Es decir, yo vengo desde la forma tradicional que antes se utilizaba Jimén, me compré una cuentecita, copiaba ya el código. Ayúdeme con esto. Bien. Una semana antes de escribirme el curso, Empecé a trabajar con con Github Coppilot.
+
+129
+00:14:24.690 --> 00:14:26.799
+Jairo Marin: Lo instalé en el
+
+130
+00:14:27.070 --> 00:14:35.819
+Jairo Marin: en el Coach, y eso fue la maravilla. Y esto hay que aprenderlo usar bien. Cuando entré, me instalé el Low Cot ya me pide la suscripción.
+
+131
+00:14:35.950 --> 00:14:41.169
+Jairo Marin: y ahí me dijeron: ya es el momento de comprarla. No es el momento. Sé que la necesito, pero la.
+
+132
+00:14:41.170 --> 00:14:41.610
+hardcore.ai.30x. cs: En que.
+
+133
+00:14:41.610 --> 00:14:50.840
+Jairo Marin: Si me explico, es como que bueno, pronto la compro y empiezo a gastar, toquen a lo que y como todavía no hemos avanzado como tanto, pues yo.
+
+134
+00:14:50.840 --> 00:14:51.180
+hardcore.ai.30x. cs: Que yo.
+
+135
+00:14:51.180 --> 00:14:54.239
+Jairo Marin: Trabajando en la tarea. Así me explico adónde voy. Es como.
+
+136
+00:14:54.380 --> 00:15:03.009
+hardcore.ai.30x. cs: Vamos a hacer un ejercicio ahorita en donde voy precisamente a hacerlo con Claude Code, y te vas a dar cuenta que sí hay que meterle ya.
+
+137
+00:15:03.450 --> 00:15:09.140
+hardcore.ai.30x. cs: y lo vamos a hacer precisamente como un ejemplo de la tarea que ustedes tienen que entregar mañana
+
+138
+00:15:10.960 --> 00:15:18.639
+hardcore.ai.30x. cs: Sí, tienes que irle metiendo mano. Ahora, 1 no necesariamente requiere Cloudecoast.
+
+139
+00:15:19.170 --> 00:15:30.710
+hardcore.ai.30x. cs: Tú podrías hacerlo utilizando los que los códigos que tienes listo, pero sabes que digamos.
+
+140
+00:15:31.060 --> 00:15:33.100
+hardcore.ai.30x. cs: Jeminay llega hasta cierto punto
+
+141
+00:15:33.330 --> 00:15:43.669
+hardcore.ai.30x. cs: en cuanto a desarrollo. Yo no lo uso para desarrollar En algún momento Lo use, usé mucho anti gravity y todo, pero en este momento para planeación, por ejemplo, yo prefiero usar opus.
+
+142
+00:15:44.690 --> 00:15:52.180
+hardcore.ai.30x. cs: No pongo a hacer algo serio en planeación o en diseño de de de arquitectura a un Jiminah.
+
+143
+00:15:53.810 --> 00:15:54.740
+hardcore.ai.30x. cs: Y eso.
+
+144
+00:15:54.740 --> 00:15:55.490
+Jairo Marin: Entonces.
+
+145
+00:15:56.560 --> 00:16:00.210
+hardcore.ai.30x. cs: Bien, Okay, entonces ahora sí
+
+146
+00:16:00.690 --> 00:16:08.310
+hardcore.ai.30x. cs: veo que, pues no hay preguntas sobre los temas de la administración de nivelación, así que nos vamos a enfocar entonces sobre
+
+147
+00:16:08.500 --> 00:16:12.719
+hardcore.ai.30x. cs: la el ejercicio de la tarea. Ok, vamos a hacer eso.
+
+148
+00:16:14.060 --> 00:16:18.450
+hardcore.ai.30x. cs: Voy a compartir pantalla con y
+
+149
+00:16:20.520 --> 00:16:24.310
+hardcore.ai.30x. cs: un ejemplo que tengo ya hecho
+
+150
+00:16:27.040 --> 00:16:34.620
+hardcore.ai.30x. cs: y lo vamos a seguir, Y yo lo que les voy a pedir es que ustedes lo vayan haciendo también listo, lo vamos a demorar? Yo creo que unos
+
+151
+00:16:35.510 --> 00:16:37.600
+hardcore.ai.30x. cs: 45 min, algo así.
+
+152
+00:16:37.980 --> 00:16:40.490
+hardcore.ai.30x. cs: Dani: Sí.
+
+153
+00:16:40.680 --> 00:16:58.990
+Diego Gomez: No se puede hacer una pregunta corta antes de precisamente meternos en eso. Y creo que conecta con la pregunta de Jairo. Y es. Yo he visto muchas formas de de de usar Cloud. Por ejemplo, Andrés lo usa dentro de Biscope, y lo mete otra. Se puede usar desde la terminal otro, pues yo, por ejemplo, lo uso en en en la aplicación de escritorio desktop.
+
+154
+00:16:59.390 --> 00:17:17.040
+Diego Gomez: pues yo si quería como antes preguntarle, Pues porque he visto que que usas mucho y y y usas cosas de una manera eficiente, ¿Cuál es como la manera recomendada y presente. Como preguntaba a Jairo, que va a arrancar y todo y pues no sé, antes de meternos en este tema. Si nos puedes dar como algún consejo de cómo sugieres tú que lo usen? M. B. S. Code, o he visto que en cursos de una vez lo meten
+
+155
+00:17:17.050 --> 00:17:31.000
+Diego Gomez: o en gantígravity, también se puede meter entonces como que al final hay tantas opciones que quisiera que por lo menos nos dieras tu sugerencia antes de arrancar, y no ya saber, bueno, así voy a hacerlo o así recomienda Dani para 1 saber si se va por ese tipo de uso de clot.
+
+156
+00:17:32.360 --> 00:17:33.150
+hardcore.ai.30x. cs: Mhm.
+
+157
+00:17:33.420 --> 00:17:40.750
+hardcore.ai.30x. cs: Listo en aquí. Está que decir listo.
+
+158
+00:17:41.510 --> 00:17:46.810
+Jose Alanya: Pero es tema, es tema de yo. Creo que hay un tema de preferencia. Ahí digo, por ejemplo, mira.
+
+159
+00:17:46.960 --> 00:17:48.639
+Jose Alanya: yo tengo Developers.
+
+160
+00:17:49.210 --> 00:18:00.270
+Jose Alanya: Todos tenemos Clouco. Ya todos tenemos Cloud Code coppilot y empresarial, y algunos Developers prefieren usar Cloud Code
+
+161
+00:18:00.460 --> 00:18:03.410
+Jose Alanya: el el play dentro visual code
+
+162
+00:18:04.200 --> 00:18:08.310
+Jose Alanya: y trabajan normal, O sea, trabajan con sus requerimientos
+
+163
+00:18:09.040 --> 00:18:13.290
+Jose Alanya: sin ningún problema. En mi caso, y otros developers
+
+164
+00:18:13.510 --> 00:18:17.599
+Jose Alanya: usan club en en terminal. A mí me gusta el terminal.
+
+165
+00:18:18.120 --> 00:18:27.740
+Jose Alanya: Vamos a terminar. Y estoy en el terminal ahí co y iterando con con el modelo y con lo que quiero ver el código. Hago Tap. Y me voy a visual Studio, y veo el resultado.
+
+166
+00:18:28.080 --> 00:18:39.450
+Jose Alanya: pero 1 prefiere estar dentro del mismo mismo aire iterando, viendo el código y viendo el la conversación que tienes con con tus agentes o con el modelo.
+
+167
+00:18:39.850 --> 00:18:45.090
+Jose Alanya: mira si tú te instalas codec, va por ese sentido, que más lo tenga más
+
+168
+00:18:45.290 --> 00:18:50.819
+Jose Alanya: como en un terminal. Y el código va a ser el artefacto fuera y lo vas a ir a ver ahí de aparte.
+
+169
+00:18:51.300 --> 00:18:58.729
+Jose Alanya: Pero como tiene, es tema de de cómo tú te te orientes o cómo te gusta entrar en el entorno?
+
+170
+00:18:59.460 --> 00:19:13.410
+Jose Alanya: No nada. No sé, no hay una. No, no hay algo figo, no ves siempre por ahí. Yo creo que tienes que probar, experimentarte con un plugin. Y de ahí experimente el término, te sientas más cómodo y vas a poder entender por dónde puedes ir.
+
+171
+00:19:14.060 --> 00:19:15.659
+Jose Alanya: Es una recomendación.
+
+172
+00:19:16.050 --> 00:19:17.720
+Diego Gomez: Listo! Listo.
+
+173
+00:19:17.720 --> 00:19:28.300
+Maritza Arias: Curiosidad porque, digamos en visual Studio. Uno también tiene una terminal. ¿hay alguna diferencia entre utilizar la terminal dentro de visual estudio a utilizar una terminal por fuera.
+
+174
+00:19:29.350 --> 00:19:33.770
+Jose Alanya: No le he notado diferencia. En particular. Yo prefiero sacarlo fuera.
+
+175
+00:19:33.980 --> 00:19:44.369
+Jose Alanya: Mira mi interacción con las los agentes o con los modelos es por un terminal fuera y lo único que hago en en visual co como tal, abro 2 terminales para que la aplicación esté corriéndose.
+
+176
+00:19:44.370 --> 00:19:55.859
+Jose Alanya: o sea, el backen y el frontal, corriendo 2 terminales dentro de visual código visual code pero afuera tengo mi terminal. Estoy tratando con con el agente o con el modelo, hace este cambio, y él comience a codificar
+
+177
+00:19:56.040 --> 00:20:02.660
+Jose Alanya: y detrás hago la web. Pero el visual Coc con 2 terminales. Lo dejo ahí porque está ejecutándose, ¿no?
+
+178
+00:20:02.790 --> 00:20:14.259
+Jose Alanya: Pero puede hacerlo así contigo. No hay diferencias, no hay diferencia para nada. Te lleva un solo terminal y te dice el coco para que ahí esté corriendo el baguette, el fraude o los servicios, y por fuera. Y quiero
+
+179
+00:20:14.390 --> 00:20:27.330
+Jose Alanya: con la gente con clauco, incluso también uso opencoal. Entonces bueno, porque tengo todo limpio que todo tu pantalla está cambiando y vas a haber más interacción con el modelo
+
+180
+00:20:27.530 --> 00:20:33.529
+Jose Alanya: que con el código como tal, porque va a ser el código de estado. No lo vas a ver. Vas a ver con los pruesas, nada más.
+
+181
+00:20:34.120 --> 00:20:35.630
+hardcore.ai.30x. cs: Bueno, listo.
+
+182
+00:20:35.920 --> 00:20:38.889
+hardcore.ai.30x. cs: Están viendo mi mi pantalla. ¿no es cierto.
+
+183
+00:20:39.850 --> 00:20:41.060
+hardcore.ai.30x. cs: Están viendo.
+
+184
+00:20:41.060 --> 00:20:41.610
+jonathan Quitian Cardenas: Mhm.
+
+185
+00:20:41.610 --> 00:20:43.000
+hardcore.ai.30x. cs: Los textos.
+
+186
+00:20:44.120 --> 00:20:48.310
+hardcore.ai.30x. cs: Miren Miren la diferencia. Lo que les estaba diciendo. Ahorita. Jose.
+
+187
+00:20:48.630 --> 00:20:50.329
+Yhefferson Cicery: Tú quieres ver 2 versiones.
+
+188
+00:20:50.500 --> 00:20:50.970
+hardcore.ai.30x. cs: Bien y.
+
+189
+00:20:50.970 --> 00:20:52.029
+Yhefferson Cicery: No te muevas. No.
+
+190
+00:20:52.150 --> 00:20:55.910
+hardcore.ai.30x. cs: Silenciamos aquí. Ya.
+
+191
+00:20:56.710 --> 00:21:01.850
+hardcore.ai.30x. cs: Entonces miren que por acá yo tengo ventanitas.
+
+192
+00:21:02.600 --> 00:21:10.080
+hardcore.ai.30x. cs: Solo les muestro esta que acá está la terminal, pero en realidad tengo un montón de terminales.
+
+193
+00:21:10.610 --> 00:21:17.410
+hardcore.ai.30x. cs: y cada una. Aquí solamente tengo 2 taps, hay ventanas que tengo. No sé, 10 taps, y es horrible.
+
+194
+00:21:18.230 --> 00:21:25.459
+hardcore.ai.30x. cs: listo. Pero en cuanto a experiencia, para mí, la mejor de experiencia por sesión, para mí, la mejor es así
+
+195
+00:21:25.930 --> 00:21:33.309
+hardcore.ai.30x. cs: por terminar, porque está completamente atada simplemente a la terminal, al sistema de archivos.
+
+196
+00:21:33.780 --> 00:21:36.930
+hardcore.ai.30x. cs: O sea, es una sola cosa: el sistema de archivos. Y Esto es como una sola cosa.
+
+197
+00:21:37.330 --> 00:21:41.330
+hardcore.ai.30x. cs: Entonces con eso fluyó muy bien, pero
+
+198
+00:21:41.480 --> 00:21:52.559
+hardcore.ai.30x. cs: reinicio el computador. Y se jodió porque es que cada una de las sesiones se salió y toca volver a entrar. Y para recuperar la sesión. Es un camello
+
+199
+00:21:52.560 --> 00:22:04.390
+hardcore.ai.30x. cs: en Cloud Code. ¿y cuál era la sesión. Ah, pues entonces 1 dice: aprende a ponerle nombre a la a cada sesión en la que 1 está
+
+200
+00:22:04.470 --> 00:22:18.109
+hardcore.ai.30x. cs: y le pone el nombre de la sesión, no así. Slash Remame, y esto se va a llamar sesión de no sé qué cosa, Y así yo me acuerdo que era esto, pero después, puesto que empezara a buscarla y ta ta ta o sea
+
+201
+00:22:18.210 --> 00:22:19.110
+hardcore.ai.30x. cs: terrible.
+
+202
+00:22:19.210 --> 00:22:26.730
+hardcore.ai.30x. cs: entonces y también un montón de ventanas. Por otro lado, tienen otra opción, que es utilizar algo como Ward.
+
+203
+00:22:27.000 --> 00:22:33.499
+hardcore.ai.30x. cs: en donde ya no tienen un montón de ventanas abiertas, por un lado a otro, sino que las tienen aquí en pestañitas. Y les ponen nombres a las sesiones
+
+204
+00:22:33.810 --> 00:22:51.100
+hardcore.ai.30x. cs: y digamos que mejoró un poquito. Sin embargo, sigue el problema de la desconexión entre lo que es la terminal y la sesión de Cloud Code reinicias el computador y se perdió la sesión de Cloud Code. Tienes que volver a entrar a Cloud y buscar cuál era la sesión. O sea, es es tremendo porque un ejemplo.
+
+205
+00:22:52.280 --> 00:23:04.059
+hardcore.ai.30x. cs: por ejemplo, aquí. Entonces yo estaba haciendo un montón de cosas por acá y se reinició el computador y me salí nuevamente en el promb del del sistema de archivos. Entonces yo tendría que volver acá
+
+206
+00:23:04.410 --> 00:23:07.290
+hardcore.ai.30x. cs: a a abrirlo
+
+207
+00:23:07.720 --> 00:23:14.350
+hardcore.ai.30x. cs: a Cloud Code, listo y estando en Cloud Code, buscar la sesión que tenía que al menos en esta Sí,
+
+208
+00:23:14.520 --> 00:23:22.580
+hardcore.ai.30x. cs: tiene. Le puse nombre y tengo que recuperar sesión. Slash Resumne antes era I New: motor
+
+209
+00:23:22.890 --> 00:23:26.569
+hardcore.ai.30x. cs: y yo. Y entonces la la recupero, pero eso es un camello.
+
+210
+00:23:26.880 --> 00:23:31.930
+hardcore.ai.30x. cs: Entonces yo dije, ah, con tanta con tanto camello. Así
+
+211
+00:23:32.740 --> 00:23:38.229
+hardcore.ai.30x. cs: pues, más bien, lo que empecé a experimentar es deadstop.
+
+212
+00:23:38.760 --> 00:23:49.800
+hardcore.ai.30x. cs: A mí me parecía terrible utilizar dextop porque me gusta. Es más, siempre la terminal. ¿no? Pero empecé a experimentar con Claudextop y realmente.
+
+213
+00:23:50.890 --> 00:24:00.280
+hardcore.ai.30x. cs: pues es aceptable. La experiencia me parece, aunque hay una limitación porque no está directamente atado al sistema de archivos como la terminal, sino que tiene una especie de sandbox.
+
+214
+00:24:01.430 --> 00:24:03.989
+hardcore.ai.30x. cs: un sandbox que lo limita en algunas cosas.
+
+215
+00:24:04.350 --> 00:24:12.700
+hardcore.ai.30x. cs: pero digamos que puedo avanzar. Y lo interesante es que yo reinicio, el computador, y no se pierde nada porque todas las sesiones las tengo aquí
+
+216
+00:24:13.180 --> 00:24:27.109
+hardcore.ai.30x. cs: y puedo opinarlas poner siempre arriba, las que estoy manejando, por ejemplo, esta cojo y la subo por acá si es que tiene prioridad, porque trabajo muchas en paralelo, Miren todo lo que está de amarillo. Está esperando el que yo vaya y mire qué es
+
+217
+00:24:27.510 --> 00:24:29.990
+hardcore.ai.30x. cs: que pidió algo, lo que sea.
+
+218
+00:24:30.250 --> 00:24:35.449
+hardcore.ai.30x. cs: Entonces me estoy acostumbrado en este momento más a la de stop. Por esa facilidad
+
+219
+00:24:35.570 --> 00:24:38.040
+hardcore.ai.30x. cs: es un tema mucho de la experiencia de uso.
+
+220
+00:24:39.010 --> 00:24:40.170
+hardcore.ai.30x. cs: Darío.
+
+221
+00:24:41.660 --> 00:24:45.730
+Dario Arteaga Villalba: Sí. Yo dale, continué y te hago mi pregunta.
+
+222
+00:24:45.730 --> 00:24:54.050
+hardcore.ai.30x. cs: No, perdón. Una última cosa que les quería decir para las personas que sí o sí, igual prefieren terminal
+
+223
+00:24:54.640 --> 00:25:00.599
+hardcore.ai.30x. cs: Échenle una mirada a los multiplexadores de terminal, como T. Emux, por ejemplo.
+
+224
+00:25:01.340 --> 00:25:05.940
+hardcore.ai.30x. cs: no aquí, digamos, Themmus, es el más famoso.
+
+225
+00:25:06.500 --> 00:25:15.020
+hardcore.ai.30x. cs: Lo interesante de esto es que en una sola terminal, en una sola ventana, ustedes pueden tener varias terminales abiertas, mira
+
+226
+00:25:15.360 --> 00:25:18.660
+hardcore.ai.30x. cs: y pues es chévere, ¿no?
+
+227
+00:25:19.700 --> 00:25:27.499
+hardcore.ai.30x. cs: Entonces le dan una miradita a eso, si es que les encanta la terminal y quieren sacarle provecho a este tipo de cosas. Los multiplexadores de terminal
+
+228
+00:25:28.020 --> 00:25:29.579
+hardcore.ai.30x. cs: listo Ahora, sí, darío.
+
+229
+00:25:29.860 --> 00:25:36.039
+Dario Arteaga Villalba: Listo? Bueno, mi pregunta va más allá, creo, a una pregunta que hizo Diego. Si mal no estoy.
+
+230
+00:25:36.630 --> 00:25:55.349
+Dario Arteaga Villalba: creo, no sé, pero era de que si retomaba un un M. V. P. Que ya tenía. Y le metía todo ese contexto al proyecto y que lo hiciera de 0, como o sea, ¿cómo ¿cuál sería la forma de yo integrar esos 2 servicios? Cloud Code con Claus design porque ves que ese design te hacen unas cosas.
+
+231
+00:25:55.600 --> 00:26:01.639
+Dario Arteaga Villalba: pucha, una interfaz muy, muy, muy supervolada, ¿cierto? Entonces, ¿cuál sería la forma en cómo.
+
+232
+00:26:02.090 --> 00:26:05.520
+Dario Arteaga Villalba: aprovechando esa Ca: Esas capacidades puede inte integrar los 2.
+
+233
+00:26:05.900 --> 00:26:07.400
+Dario Arteaga Villalba: No sé si me va a entender.
+
+234
+00:26:07.400 --> 00:26:08.860
+hardcore.ai.30x. cs: Sí, sí, sí, sí, por supuesto.
+
+235
+00:26:08.960 --> 00:26:23.290
+hardcore.ai.30x. cs: yo no he experimentado mucho con Claude design, pero conceptualmente, lo que yo he visto es que tú en Claude design Podrías crear design systems.
+
+236
+00:26:23.450 --> 00:26:38.969
+hardcore.ai.30x. cs: ¿no? Entonces le das una muestra de algo que quieres una iconografía un One pagere algo de referencia, y tú le puedes decir, quiero que me construyas todo un design system para mi aplicación con esto.
+
+237
+00:26:39.150 --> 00:26:58.050
+hardcore.ai.30x. cs: y te lo arma. Entonces te da iconos tipografías, assets de todo tipo, y eso tú lo puedes, esos archivos, tú los puedes utilizar en en Cloud Code diciéndole. Ok, vamos a generar esta interfaz. Utilice ese design system y Ra.
+
+238
+00:26:58.230 --> 00:27:01.620
+hardcore.ai.30x. cs: o sea, es la M es como lo más natural que yo haría.
+
+239
+00:27:02.330 --> 00:27:04.010
+hardcore.ai.30x. cs: Sí, me va a entender.
+
+240
+00:27:04.010 --> 00:27:06.720
+Dario Arteaga Villalba: Sí, sí, súper súper súper, no listo.
+
+241
+00:27:07.100 --> 00:27:09.530
+hardcore.ai.30x. cs: Okay, listo y Diego.
+
+242
+00:27:11.580 --> 00:27:24.949
+Diego Gomez: Sí, perdón es, es, es lo mismo, pero quería como cerrar ahí. Es entonces Claude de Stop. Te pareció muy bueno para manejar las sesiones. Pero entonces, si entendí bien el uso que le dabas a la terminal y que no trataría de hacer en Cloud. De esto es una sesión
+
+243
+00:27:24.950 --> 00:27:33.569
+Diego Gomez: por C, D, o o por por directory, o sea, por por carpeta como para que siempre esté atado ahí. Eso es lo que tú tratas de hacer. Dani: Sí, sí, entiende Bien.
+
+244
+00:27:33.980 --> 00:27:35.590
+hardcore.ai.30x. cs: Okay.
+
+245
+00:27:37.650 --> 00:27:44.620
+hardcore.ai.30x. cs: Eso es bien interesante, también. No, Mi recomendación es que ustedes
+
+246
+00:27:44.850 --> 00:27:51.270
+hardcore.ai.30x. cs: tengan una carpeta en donde tengan sus proyectos los proyectos, sus usuarios, las proyectos, digamos.
+
+247
+00:27:51.380 --> 00:27:55.730
+hardcore.ai.30x. cs: y allí una carpeta por cada proyecto listo.
+
+248
+00:27:56.010 --> 00:28:04.110
+hardcore.ai.30x. cs: Ustedes van a trabajar en el proyecto de hardcore Y ahí entran la carpeta de hardcore ahí en la terminal, y estando allí, arrancan Cloud.
+
+249
+00:28:05.140 --> 00:28:07.570
+hardcore.ai.30x. cs: entonces Cloud arranca en ese directorio.
+
+250
+00:28:07.980 --> 00:28:09.880
+hardcore.ai.30x. cs: y ahí hacen todo lo que tienen que hacer.
+
+251
+00:28:10.660 --> 00:28:17.549
+hardcore.ai.30x. cs: ya el universo de Claude sería esa carpeta. Y allí meten todo lo que necesiten.
+
+252
+00:28:17.760 --> 00:28:26.669
+hardcore.ai.30x. cs: Entonces, Cloud se va a guiar siempre de los archivos Cloud que ustedes tienen allí y total, pues además de los globales, no de las definiciones globales del punto Cloud global que esté en tu Home.
+
+253
+00:28:27.410 --> 00:28:30.360
+hardcore.ai.30x. cs: Pero Pero es E es esa. Ahora
+
+254
+00:28:31.380 --> 00:28:36.670
+hardcore.ai.30x. cs: Tú puedes trabajar muchas cosas en paralelo en el mismo proyecto.
+
+255
+00:28:37.570 --> 00:28:43.900
+hardcore.ai.30x. cs: Entonces siempre te vas a parar en esa misma carpeta y abrir más terminales, ¿cierto? Listo.
+
+256
+00:28:44.090 --> 00:28:47.200
+hardcore.ai.30x. cs: Pero tú también vas a trabajar en más proyectos.
+
+257
+00:28:47.620 --> 00:28:49.530
+hardcore.ai.30x. cs: Entonces vas a las otras carpetas.
+
+258
+00:28:49.740 --> 00:28:54.020
+hardcore.ai.30x. cs: Y en esas carpetas abres nuevamente god.
+
+259
+00:28:54.570 --> 00:29:01.810
+hardcore.ai.30x. cs: Eso es como para arrancar eso por ahí es un buen arranque, pero eventualmente
+
+260
+00:29:02.240 --> 00:29:06.869
+hardcore.ai.30x. cs: hay otros enfoques. Yo, por ejemplo, ya no hago eso. Eso. Lo hacía al principio.
+
+261
+00:29:07.260 --> 00:29:12.600
+hardcore.ai.30x. cs: En este momento yo tengo una sola carpeta desde donde hago todo.
+
+262
+00:29:14.040 --> 00:29:16.570
+hardcore.ai.30x. cs: porque yo tengo una especie de Second Brain.
+
+263
+00:29:17.220 --> 00:29:25.820
+hardcore.ai.30x. cs: una, un sistema muy loco que que tiene el contexto de todo todo todo todo lo que hago en mis proyectos, mis negocios, todo.
+
+264
+00:29:26.950 --> 00:29:38.779
+hardcore.ai.30x. cs: Y entonces yo le digo ahorita. Vamos a trabajar en hardcore ya. Y quiero que Ta. Ta Ta Ta ta ta Tai, y el sabe va y busca. En mi Volt toda la información de contexto. Y para mí es muy fácil hacer cualquier cosa muy rápido, porque
+
+265
+00:29:38.950 --> 00:29:40.539
+hardcore.ai.30x. cs: la magia está en el contexto.
+
+266
+00:29:41.590 --> 00:29:46.580
+hardcore.ai.30x. cs: Así que eventualmente ustedes van a llegar a eso también listo.
+
+267
+00:29:51.330 --> 00:29:55.200
+hardcore.ai.30x. cs: Se frenó. Se cone estoy vivo. Me escuchan.
+
+268
+00:29:57.420 --> 00:29:58.960
+Jose Alanya: Sí, Sí.
+
+269
+00:29:58.960 --> 00:29:59.720
+Francisco Murcia: Te escuchamos.
+
+270
+00:29:59.720 --> 00:30:06.770
+hardcore.ai.30x. cs: Agua se congeló fideo. Entonces, ¿qué asusté? Yo dije, Me pasó lo mismo que me pasó en la sesión anterior. Me quedé hablando solo
+
+271
+00:30:07.460 --> 00:30:09.110
+hardcore.ai.30x. cs: y me desconecté.
+
+272
+00:30:09.230 --> 00:30:11.860
+hardcore.ai.30x. cs: Bueno, listo, Muy bien, chicos. Ahora, sí
+
+273
+00:30:12.550 --> 00:30:15.230
+hardcore.ai.30x. cs: vamos a a mostrarles este ejercicio.
+
+274
+00:30:15.760 --> 00:30:19.809
+hardcore.ai.30x. cs: Lo que yo les voy a pedir es que cada 1 abra su terminal
+
+275
+00:30:20.260 --> 00:30:27.669
+hardcore.ai.30x. cs: vaya a la carpeta en donde tiene los documentos que le pasamos los archivos Smarckdown
+
+276
+00:30:28.300 --> 00:30:34.280
+hardcore.ai.30x. cs: y también pongan allí la información
+
+277
+00:30:34.540 --> 00:30:40.999
+hardcore.ai.30x. cs: que ustedes hicieron del deep Research, por ejemplo, que es finalmente contexto
+
+278
+00:30:41.240 --> 00:30:49.450
+hardcore.ai.30x. cs: de la idea del producto que ustedes quieren hacer o de la idea del problema que van a resolver en su compañía.
+
+279
+00:30:49.570 --> 00:30:53.300
+hardcore.ai.30x. cs: Entonces, aquí yo solamente les voy a mostrar un ejemplo
+
+280
+00:30:53.940 --> 00:30:55.930
+hardcore.ai.30x. cs: listo, pero ustedes vayan haciendo eso.
+
+281
+00:30:56.400 --> 00:30:57.820
+hardcore.ai.30x. cs: Y
+
+282
+00:30:57.970 --> 00:31:05.520
+hardcore.ai.30x. cs: y lo y lo voy a hacer aquí con los con algunos de los productos que están en el banco de productos que también les pasé
+
+283
+00:31:05.880 --> 00:31:13.819
+hardcore.ai.30x. cs: entonces le digo: Ea: Vaya al archivo de banco de productos, ¿no? Cuáles son los productos que hay disponibles? Pues son estos sí, estos y estos
+
+284
+00:31:14.050 --> 00:31:20.819
+hardcore.ai.30x. cs: mhm, yo le digo okay, entonces ojo, miren lo que le voy a decir aquí. Le voy a decir.
+
+285
+00:31:21.220 --> 00:31:23.929
+hardcore.ai.30x. cs: okay. Entonces selecciona este archivo.
+
+286
+00:31:24.440 --> 00:31:32.280
+hardcore.ai.30x. cs: el el de Linternal Solutions Grif. Y le digo, Ok, vamos a construir este artefacto para el sistema de Scrow. ¿cuál es el sistema de Scrow?
+
+287
+00:31:32.870 --> 00:31:39.330
+hardcore.ai.30x. cs: Miren, aquí está Es el cuarto producto dentro del banco de productos es un producto.
+
+288
+00:31:40.160 --> 00:31:51.149
+hardcore.ai.30x. cs: Y entonces me dice ojo hermano. Cómo así el sistema va a construir ese brief pero ojo, ese template está pensado para problemas internos. El del interno solución brif
+
+289
+00:31:51.850 --> 00:32:07.490
+hardcore.ai.30x. cs: no de empresas, no para un producto. El Scrow es claramente un producto curado, Así que mejor no lo haga. Yo le digo, ah, bueno, sí, listo. Entonces, más bien, no cojo el Internet solution, sino que cojo el production Word.
+
+290
+00:32:07.720 --> 00:32:10.749
+hardcore.ai.30x. cs: Y vamos mejor con eso para el sistema de Scrow.
+
+291
+00:32:11.310 --> 00:32:13.919
+hardcore.ai.30x. cs: Ya miren, solamente le estoy diciendo ese
+
+292
+00:32:14.140 --> 00:32:16.600
+hardcore.ai.30x. cs: Ese eso. Es todo el Prom. No hay nada más arriba.
+
+293
+00:32:16.790 --> 00:32:20.729
+hardcore.ai.30x. cs: Se dan cuenta la car me paro en la carpeta donde está esa información
+
+294
+00:32:21.570 --> 00:32:26.309
+hardcore.ai.30x. cs: y le digo que vamos a trabajar este Markdown sobre
+
+295
+00:32:26.650 --> 00:32:34.530
+hardcore.ai.30x. cs: el el el archivo que tiene la información del producto que quiero construir, la información de base.
+
+296
+00:32:35.260 --> 00:32:40.550
+hardcore.ai.30x. cs: Yo le puedo decir también que vamos a ejecutar este
+
+297
+00:32:40.760 --> 00:32:45.100
+hardcore.ai.30x. cs: sobre todos los documentos que puedes encontrar en la carpeta. Le dijo.
+
+298
+00:32:45.390 --> 00:32:50.669
+hardcore.ai.30x. cs: analiza todos los documentos que tienen las carpetas. Y con eso quiero que armemos el product viction Board.
+
+299
+00:32:51.810 --> 00:32:54.790
+hardcore.ai.30x. cs: Eso también se lo puede decir Okay.
+
+300
+00:32:55.500 --> 00:32:59.489
+hardcore.ai.30x. cs: Entonces ahí comienza a trabajar y ahorita. Miramos lo demás, fabián.
+
+301
+00:33:00.800 --> 00:33:05.689
+fabian heredia: Sí. Daniel. Mira, yo. Yo. Lo que hice fue que me creé un proyecto en Jith. Hub.
+
+302
+00:33:05.880 --> 00:33:13.260
+fabian heredia: cogí. Lo que voy a hacer es un es el Solution, el interno Solution. Entonces yo cogí ese Markdown.
+
+303
+00:33:13.500 --> 00:33:19.630
+fabian heredia: Y en mi carpeta, donde creé mi rep creé una carpeta que se llama Idea
+
+304
+00:33:19.850 --> 00:33:23.050
+fabian heredia: copié y pegué ese Mardown del Internet Solution
+
+305
+00:33:23.470 --> 00:33:38.729
+fabian heredia: y me puse, o sea, cada una de las preguntas. Me lo leí a cada una de las preguntas, pues empecé a hacer lo que estaba la recomendación, pero empecé a escribirla. No empecé a usar ningún agente para que me lo completara, sino empecé a escribirla. Arranqué a tirarla sobre esa plantilla que tú nos compartiste.
+
+306
+00:33:38.840 --> 00:33:42.849
+fabian heredia: Y y creo que ya tengo como el 70 por 100 de todo eso que escrib.
+
+307
+00:33:43.120 --> 00:33:43.850
+hardcore.ai.30x. cs: Okay.
+
+308
+00:33:43.850 --> 00:33:56.669
+fabian heredia: Obvio. Me apoyé después en una guía, No usé cloud, sino Usé Jemini y le pregunté que cómo se construía, y más o menos me dijo lo mismo que tú me estabas poniendo en el templeito. Entonces dije, bueno.
+
+309
+00:33:56.870 --> 00:34:04.060
+fabian heredia: vamos bien, Entonces yo lo hice a mano. No lo hice. No lo hice apoyado por la I A, para que.
+
+310
+00:34:04.720 --> 00:34:16.050
+fabian heredia: pues, como que mejorara los textos de lo que yo estaba escribiendo, si no me acuerdo a lo que yo recopilé internamente en la empresa, pues vine y lo y lo puse en ese en ese template que tú nos compartiste. Y ahí estoy
+
+311
+00:34:16.300 --> 00:34:16.849
+fabian heredia: ahí, voy.
+
+312
+00:34:17.699 --> 00:34:19.559
+hardcore.ai.30x. cs: Ahí te puedo hacer una recomendación.
+
+313
+00:34:21.199 --> 00:34:27.389
+hardcore.ai.30x. cs: Está buenísimo que 1 mismo lo haga, sí, pero pero
+
+314
+00:34:27.840 --> 00:34:30.699
+hardcore.ai.30x. cs: siempre cae bien una ayuda experta.
+
+315
+00:34:31.080 --> 00:34:32.980
+hardcore.ai.30x. cs: como yo lo haría en tu lugar.
+
+316
+00:34:33.960 --> 00:34:36.900
+hardcore.ai.30x. cs: Yo le digo a la gente Birdman.
+
+317
+00:34:37.730 --> 00:34:46.250
+hardcore.ai.30x. cs: vamos los 2 a diligenciar ese documento, a llenar cada 1 de los de los apartados que me está pidiendo. Yo quiero que tú
+
+318
+00:34:46.400 --> 00:34:53.180
+hardcore.ai.30x. cs: me vayas pidiendo a mí el texto de cada una de las secciones, una por una.
+
+319
+00:34:54.520 --> 00:35:05.540
+hardcore.ai.30x. cs: Y yo voy a escribir. Ta: Ta: Ta Ta Ta Ta, como si lo estuvieras editando el archivo Maldown. ¿no? Entonces escribes planmpl y le digo yo. Introduzco el texto y luego quiero que tú
+
+320
+00:35:05.860 --> 00:35:15.590
+hardcore.ai.30x. cs: convoques a un equipo de 3 expertos mundiales en esa materia y hagan una evaluación
+
+321
+00:35:15.820 --> 00:35:18.390
+hardcore.ai.30x. cs: de lo que yo ingresé allí
+
+322
+00:35:18.970 --> 00:35:22.779
+hardcore.ai.30x. cs: y me den recomendaciones, críticas y sugerencias.
+
+323
+00:35:25.100 --> 00:35:30.120
+hardcore.ai.30x. cs: y entonces no te imaginas la experiencia que vas a tener las perspectivas que vas a ganar.
+
+324
+00:35:30.500 --> 00:35:42.760
+hardcore.ai.30x. cs: Y luego, ah, sí, esto no, no estoy ¿de acuerdo, lo que dice este experto, no lo que dice este otro. Si bla, bla listo. Así Así quedó bien, vamos a la siguiente sección, entonces listo. Siguiente: sección igual
+
+325
+00:35:43.690 --> 00:35:46.899
+hardcore.ai.30x. cs: entonces se convierte en un trabajo colaborativo.
+
+326
+00:35:47.920 --> 00:35:49.730
+hardcore.ai.30x. cs: Así que parte de lo mismo.
+
+327
+00:35:50.050 --> 00:35:53.610
+hardcore.ai.30x. cs: pero que mediante la interacción en tiempo real.
+
+328
+00:35:53.870 --> 00:35:58.360
+hardcore.ai.30x. cs: Esa vaina explota en calidad. Te cuento, Es increíble
+
+329
+00:36:00.160 --> 00:36:04.059
+hardcore.ai.30x. cs: lo pruebas y me y y me y nos cuentas después, listo.
+
+330
+00:36:05.470 --> 00:36:06.220
+fabian heredia: Claro que sí.
+
+331
+00:36:07.150 --> 00:36:08.800
+hardcore.ai.30x. cs: Súper. Francisco.
+
+332
+00:36:12.180 --> 00:36:21.439
+Francisco Murcia: Gracias a mí, pues te cuento que yo hice algo muy parecido a lo que tú hiciste
+
+333
+00:36:21.810 --> 00:36:29.879
+Francisco Murcia: inicialmente. Yo tenía el documento en en formato. Doc toque X, Y
+
+334
+00:36:30.200 --> 00:36:36.580
+Francisco Murcia: me bajé una extensión en Ds Code para convertirlo en Mark Brown luego
+
+335
+00:36:37.220 --> 00:36:47.139
+Francisco Murcia: con el resumen de ese documento. Lo lo llevé a Jeminay y generé los 2 documentos.
+
+336
+00:36:47.140 --> 00:36:48.459
+hardcore.ai.30x. cs: Los 2 Díple Sergio.
+
+337
+00:36:49.020 --> 00:36:52.449
+Francisco Murcia: Sí con el Deem Search y los exporté a Markdown.
+
+338
+00:36:52.640 --> 00:36:58.500
+Francisco Murcia: los guardé en la carpeta y con y con la terminal que está dentro de Ds Code.
+
+339
+00:36:58.730 --> 00:37:04.939
+Francisco Murcia: pues le dije, por favor, complete este documento con base a los archivos que tengo en esta carpeta.
+
+340
+00:37:05.140 --> 00:37:05.790
+hardcore.ai.30x. cs: Mhm.
+
+341
+00:37:05.990 --> 00:37:08.599
+Francisco Murcia: Y pues lo hizo de maravilla.
+
+342
+00:37:08.960 --> 00:37:11.560
+hardcore.ai.30x. cs: Si te decía, me imaginé que ibas a decir eso.
+
+343
+00:37:11.560 --> 00:37:12.390
+Francisco Murcia: Mierda.
+
+344
+00:37:12.390 --> 00:37:13.000
+hardcore.ai.30x. cs: Mhm.
+
+345
+00:37:13.000 --> 00:37:20.750
+Francisco Murcia: Y es como tal vez 1 como quitarse el velo de 1, porque 1 a veces dice como que oiga, estoy haciendo trampa por utilizar la guía, no
+
+346
+00:37:20.910 --> 00:37:23.730
+Francisco Murcia: que creo que es un gran velo que tenemos todos.
+
+347
+00:37:23.730 --> 00:37:24.130
+hardcore.ai.30x. cs: Sí.
+
+348
+00:37:24.130 --> 00:37:33.410
+Francisco Murcia: Pero pues en realidad es pues es la realidad de lo que tenemos y hay que usar, y hace el trabajo muy bien. Eso es cuestión de revisarlo, que esté bien y, y, pues, seguir adelante.
+
+349
+00:37:34.690 --> 00:37:39.900
+hardcore.ai.30x. cs: Chévere chévere que compartas. Eso, claro es que es una.
+
+350
+00:37:40.310 --> 00:37:47.039
+hardcore.ai.30x. cs: Es una forma de trabajar distinta. Se dan cuenta, es una forma de trabajar distinta. Hay que aprender.
+
+351
+00:37:47.150 --> 00:37:57.999
+hardcore.ai.30x. cs: Tenemos que desaprender muchas cosas y aprender nuevas. Entonces, muy bacano. Ahora, sí, sigamos acá. Para que ustedes miren como la filosofía, la lógica de todo esto. Y quienes no lo hayan hecho todavía lo pueden completar.
+
+352
+00:37:58.700 --> 00:38:08.250
+hardcore.ai.30x. cs: Ya le dijimos que haga esa vuelta. Como Francisco, nos estaba mostrando y dice Okay, voy a crear el propio vision World completando para el scrow.
+
+353
+00:38:08.950 --> 00:38:10.880
+hardcore.ai.30x. cs: El template ya tiene un ejemplo
+
+354
+00:38:12.030 --> 00:38:21.220
+hardcore.ai.30x. cs: que hay en el en el documento que yo le envié. Ya hay como un ejemplo, voy a construir una versión diferenciada y más profunda, con un ángulo de nicho
+
+355
+00:38:21.330 --> 00:38:22.490
+hardcore.ai.30x. cs: para la Tam
+
+356
+00:38:23.030 --> 00:38:29.460
+hardcore.ai.30x. cs: con nombre propio y métricas concretas. Ok, listo, Porque, ¿por qué está haciendo todo eso? Pues porque ya
+
+357
+00:38:29.890 --> 00:38:35.929
+hardcore.ai.30x. cs: tiene un documento de base que le dice qué es lo que tiene que hacer. Es lo más importante, el archivo Mark Down de base.
+
+358
+00:38:36.860 --> 00:38:44.250
+hardcore.ai.30x. cs: Saquen Jugo y me dice: listo: mira, ya creé el productisionboard está aquí en el archivo Mardown
+
+359
+00:38:45.610 --> 00:38:51.959
+hardcore.ai.30x. cs: Okay, decisiones que tomé. Miren, decisiones que tomé.
+
+360
+00:38:52.610 --> 00:38:57.489
+hardcore.ai.30x. cs: Pues nombre, pro le puse un nombre: el ángulo de diferenciación un poco de cosas.
+
+361
+00:38:57.950 --> 00:39:08.930
+hardcore.ai.30x. cs: yo hubiera podido acá, arriba, decirle: vamos, sección por sección. Lo que les dije, No, yo te voy a meter la información o tú me propones, tú me propones la sección.
+
+362
+00:39:09.010 --> 00:39:26.989
+hardcore.ai.30x. cs: Yo te doy observaciones. Me llamas a un grupo de expertos mundiales que revisen Si eso hace sentido que les den perspectivas cosas, lo ajustamos. Y luego, si pasamos a la siguiente sección, o sea, pudo haber sido así, Y en medio de esas secciones, él pudo haber dicho oiga aquí, tienes que tomar una decisión en cuanto a eso. En cuanto a lo otro en cuanto a lo otro.
+
+363
+00:39:27.370 --> 00:39:29.230
+hardcore.ai.30x. cs: y es trabajo colaborativo.
+
+364
+00:39:29.500 --> 00:39:33.930
+hardcore.ai.30x. cs: Es la mejor forma. Esto que dice aquí, pues
+
+365
+00:39:34.510 --> 00:39:37.450
+hardcore.ai.30x. cs: no es de hacer rápido las cosas.
+
+366
+00:39:37.750 --> 00:39:41.489
+hardcore.ai.30x. cs: Pero no es tan chévere porque tú no tienes un entendimiento profundo.
+
+367
+00:39:43.320 --> 00:39:46.810
+hardcore.ai.30x. cs: Y en esto 1 tiene que tener un entendimiento profundo
+
+368
+00:39:48.190 --> 00:39:53.260
+hardcore.ai.30x. cs: la recomendación. Por eso es hacerlo sección por sección. Aquí lo hice para mostrarles nomás.
+
+369
+00:39:54.630 --> 00:39:57.330
+hardcore.ai.30x. cs: le digo, bueno, dame un p. D. F.
+
+370
+00:39:57.700 --> 00:40:02.340
+hardcore.ai.30x. cs: Entonces me dio el Pdf. Vamos a ver si está por acá.
+
+371
+00:40:03.080 --> 00:40:05.470
+hardcore.ai.30x. cs: El P. D F, de esto.
+
+372
+00:40:06.060 --> 00:40:10.960
+hardcore.ai.30x. cs: De Research research producciones aquí está.
+
+373
+00:40:12.780 --> 00:40:17.659
+hardcore.ai.30x. cs: Entonces miren, me da me da este resultado.
+
+374
+00:40:18.080 --> 00:40:23.630
+hardcore.ai.30x. cs: Producmission Board artefacto, estación. Uno. Chin Chin Yin, producto seleccionado aquí está
+
+375
+00:40:24.050 --> 00:40:41.789
+hardcore.ai.30x. cs: producto. Le puso el nombre argent ball, descripción en una línea. ¿es esto infraestructura de Scrow, autónomo en u s. D, C, que permite a agentes de inteligencia artificial contratar, pagar y verificar servicios entre sí sin intervención humana optimizada para builders web. Tres y fintech en Latinoamérica
+
+376
+00:40:42.870 --> 00:40:48.859
+hardcore.ai.30x. cs: es el Stripe para agentes que no pueden firmar contratos y apuntó. Ese Ese es el producto.
+
+377
+00:40:49.360 --> 00:40:57.579
+hardcore.ai.30x. cs: Ya el problema que resuelve Plin Plin, Plin, Plin Plin y montón de cosas aquí, que son los del
+
+378
+00:40:58.180 --> 00:41:01.600
+hardcore.ai.30x. cs: los del juego Vision Board Okay.
+
+379
+00:41:01.830 --> 00:41:04.759
+hardcore.ai.30x. cs: Entonces dice: okay, listo. Ya lo vi
+
+380
+00:41:05.040 --> 00:41:10.160
+hardcore.ai.30x. cs: Lo chequeé el detalle y toda la cosa y.
+
+381
+00:41:11.600 --> 00:41:15.220
+Jairo Marin: Permiso de diseño. Esto ya lo tiene montado en todo su entorno. Me imagino.
+
+382
+00:41:16.430 --> 00:41:20.560
+hardcore.ai.30x. cs: Sí, el es que el el claro.
+
+383
+00:41:20.560 --> 00:41:22.379
+Jairo Marin: Todo sale igual a lo que nosotros vemos.
+
+384
+00:41:23.440 --> 00:41:35.499
+hardcore.ai.30x. cs: Claro. Sí, el mira aquí está. Voy a generar el Pdf con el estilo consistente con el material de hardcore yaj porque estoy hablándole de hardcore. Y aunque no estoy en la carpeta, estoy en mi secret, pero él sabe que estoy en esto.
+
+385
+00:41:35.860 --> 00:41:37.180
+hardcore.ai.30x. cs: entonces ya le aplica.
+
+386
+00:41:37.720 --> 00:41:45.310
+Francisco Murcia: Cómo, cómo lo subiste? Yo también tenía la misma pregunta: ¿qué archivo tienes un punto Css: o cómo qué es.
+
+387
+00:41:45.310 --> 00:41:55.350
+hardcore.ai.30x. cs: No hay muchas formas de hacerlo. La más simple es que ustedes arranquen en una sesión
+
+388
+00:41:57.360 --> 00:42:01.200
+hardcore.ai.30x. cs: que tengan un documento y le quieren Másdown y le digan.
+
+389
+00:42:01.400 --> 00:42:04.120
+hardcore.ai.30x. cs: convierte ese documento en P. D, F, Pero
+
+390
+00:42:04.580 --> 00:42:17.429
+hardcore.ai.30x. cs: quiero que uses el el estilo visual de este logo que te estoy pasando o revisa este documento o este Pdf que tiene el manual de marca
+
+391
+00:42:17.720 --> 00:42:29.000
+hardcore.ai.30x. cs: o mira este Pdf, que es el Design System, o mira este Html, que es el design System. Más bien un Html para Design System toda la vida es cierto y los Css.
+
+392
+00:42:30.490 --> 00:42:33.859
+hardcore.ai.30x. cs: Y con eso quiero que me construyas el P. D, F,
+
+393
+00:42:34.490 --> 00:42:52.639
+hardcore.ai.30x. cs: Entonces llega y pum, se lo pasa el Pdf ya y ustedes empiezan a verlo, dice uy, pero los apliques de ese color no mira siempre que hay apliques hazlos en En el otro color del de la marca ta ta ta pero nunca me dejes párrafos, párrafos, huérfanos ni títulos sueltos. Al final, nunca lo hagas.
+
+394
+00:42:52.730 --> 00:43:04.909
+hardcore.ai.30x. cs: luego las tablas tienen que ta ta ta ta ta noqueando. Y cuando ya ya ustedes dicen, así es que quiero que me quede el documento. Muchas gracias. Le dices al final, ¿sabes qué? Hazme un esquí
+
+395
+00:43:05.510 --> 00:43:18.379
+hardcore.ai.30x. cs: para crear documentos de hardcore. Y así siempre siempre que te pida los números vas a hacer así. Después de estar 2 h en cacharreando y probándote, hay una esquinas, tú, y ya después, siempre que le pidan. Una
+
+396
+00:43:18.740 --> 00:43:20.410
+hardcore.ai.30x. cs: salió excelente.
+
+397
+00:43:21.170 --> 00:43:23.039
+hardcore.ai.30x. cs: Es la mejor forma.
+
+398
+00:43:23.040 --> 00:43:28.880
+Francisco Murcia: Genial. Sí, Sí. No. Genial! Porque precisamente estaba pensando en eso, generar
+
+399
+00:43:29.280 --> 00:43:44.289
+Francisco Murcia: un archivo, pues en este caso ya ya Sé que es un Skill para compartirlo con toda la empresa, porque veo que están generando documentos por todo lado, y cada 1 está en un formato diferente y se está volviendo una locura. Entonces, bueno, pues la idea es poderlo compartir de esa manera.
+
+400
+00:43:44.940 --> 00:43:46.550
+hardcore.ai.30x. cs: Chévere listo.
+
+401
+00:43:46.830 --> 00:43:50.199
+hardcore.ai.30x. cs: Bueno, entonces aquí ya me da el Pdf
+
+402
+00:43:50.400 --> 00:43:53.429
+hardcore.ai.30x. cs: y yo le digo ahora realiza los Deep Research.
+
+403
+00:43:53.930 --> 00:43:58.419
+hardcore.ai.30x. cs: que él ya sabe, según el documento que hay que hacer 2, Yo le digo: realízalos.
+
+404
+00:43:58.790 --> 00:44:09.999
+hardcore.ai.30x. cs: le dice Okay, la han solo los 2 agentes en paralelo. Cada 1 va a hacer la vuelta. Yo les sugerí Gemi porque es el mejor haciendo deep Research, pero aquí, por ejemplo, yo lo hice directamente en Cloude code
+
+405
+00:44:10.310 --> 00:44:17.400
+hardcore.ai.30x. cs: ya. Yo confío más en el de Germinay para los de Research, porque hace una exploración muy profunda de de fuentes.
+
+406
+00:44:18.490 --> 00:44:27.280
+hardcore.ai.30x. cs: El hecho es que aquí dice: empieza a ti, te dice, Uy, hermano corrección importante que destapó esta vaina. Ars Scrow no ganó. El Hackathon quedó. En segundo lugar.
+
+407
+00:44:27.600 --> 00:44:38.550
+hardcore.ai.30x. cs: el ganador fue tal este otro, y no sé qué tata está alza. La empresa está viva con 10 000 000 en Founda Okay lo financiaron estos manes. Hay que evitar el product Viction board
+
+408
+00:44:39.200 --> 00:44:40.130
+hardcore.ai.30x. cs: Ah, listo.
+
+409
+00:44:41.240 --> 00:44:47.849
+hardcore.ai.30x. cs: El segundo agente terminó hallazgos brutales. Mire Coinbase Commerce Protgol ya hace esto gratis. Y en producción
+
+410
+00:44:49.170 --> 00:44:58.079
+hardcore.ai.30x. cs: miércoles, y hoy que quería hacer esta Vaini cobrar como era así. Mire y circo. Legend Stack lanzó ayer 11 de mayo con exactamente la misma propuesta
+
+411
+00:44:58.780 --> 00:45:02.050
+hardcore.ai.30x. cs: procesa X 402 28 000
+
+412
+00:45:02.180 --> 00:45:07.770
+hardcore.ai.30x. cs: dólares al día reales. Tú, ay madre y ahora
+
+413
+00:45:08.660 --> 00:45:11.780
+hardcore.ai.30x. cs: démosle una mirada a los deep research.
+
+414
+00:45:12.320 --> 00:45:14.959
+hardcore.ai.30x. cs: Entonces miren esta vaina.
+
+415
+00:45:15.570 --> 00:45:24.759
+hardcore.ai.30x. cs: Resulta que el deep research de validación que está Acá arranca diciendo: el mercado existe y es urgente. Hoy muévase.
+
+416
+00:45:26.240 --> 00:45:29.879
+hardcore.ai.30x. cs: Eso te está diciendo ese de electricidad y te justifica todo eso.
+
+417
+00:45:30.420 --> 00:45:36.120
+hardcore.ai.30x. cs: Y luego el otro que yo le dije: oiga hermano. Dígame ¿por qué no hay que hacer esta vaina
+
+418
+00:45:36.720 --> 00:45:43.640
+hardcore.ai.30x. cs: adviértame porque No, el Nerte Ldr dice: oiga. Coinbase. Ya tiene esto gratis opensours.
+
+419
+00:45:44.240 --> 00:45:45.349
+hardcore.ai.30x. cs: Se dan cuenta.
+
+420
+00:45:45.900 --> 00:45:56.869
+hardcore.ai.30x. cs: Lo que pasa es que ustedes tienen que aprender a lidiar con una característica de los elementos que se llama la psicofancia mal traducida en inglés. Se llama Psycho Fancy.
+
+421
+00:45:57.410 --> 00:45:59.520
+hardcore.ai.30x. cs: que es esa característica
+
+422
+00:45:59.660 --> 00:46:08.670
+hardcore.ai.30x. cs: que con la que siempre nos dicen todo. Sí, Sí, señor. Sí, tienes razón de modelo, estás equivocado porque no sé si perdón, la total.
+
+423
+00:46:10.030 --> 00:46:13.750
+hardcore.ai.30x. cs: entonces hay que aprender a lidiar con eso.
+
+424
+00:46:14.100 --> 00:46:15.930
+hardcore.ai.30x. cs: Por eso las 2 perspectivas.
+
+425
+00:46:16.110 --> 00:46:21.800
+hardcore.ai.30x. cs: Entonces chévere ahora darle los 2 contextos a la gente no es cierto.
+
+426
+00:46:23.200 --> 00:46:32.879
+hardcore.ai.30x. cs: Y Y ya que los hace entonces dice, bueno, ya la validación más bien está en 3, punto, 5 de 5: la crítica.
+
+427
+00:46:32.990 --> 00:46:41.320
+hardcore.ai.30x. cs: el scoring, 4, punto 5 de 5 de riesgo, o sea, o mata o haga pívots. Pero no se meta por ahí te está diciendo
+
+428
+00:46:41.480 --> 00:46:44.270
+hardcore.ai.30x. cs: 3 correcciones factuales urgentes.
+
+429
+00:46:44.950 --> 00:46:53.150
+hardcore.ai.30x. cs: tal tal tal riesgos que no estaban en el production board inicial, porque se dieron cuenta que el inicio. Yo hice un
+
+430
+00:46:53.610 --> 00:47:02.099
+hardcore.ai.30x. cs: y dice por qué lo hice? Porque da contexto para el Deep Research, una primera versión de borrador.
+
+431
+00:47:02.400 --> 00:47:10.259
+hardcore.ai.30x. cs: me dice Bea, esto no estaba en el production bore el El mercado total disponible real es de tanto
+
+432
+00:47:10.610 --> 00:47:14.849
+hardcore.ai.30x. cs: el mercado justifica. Alguien value, todavía no existe hermano.
+
+433
+00:47:14.970 --> 00:47:23.710
+hardcore.ai.30x. cs: La auditoría cuesta en realidad esto usar el L. M como juez le hacía así a la decisión recomendada
+
+434
+00:47:23.950 --> 00:47:25.829
+hardcore.ai.30x. cs: el Research critica
+
+435
+00:47:26.380 --> 00:47:39.220
+hardcore.ai.30x. cs: crítica por pone 5 pivots concretos: ta Ta Ta Ta: Yo le digo, Ok, abre los Pdf y ya abrimos los del los Pdf del del Deep Research, que se los acaba de mostrar.
+
+436
+00:47:39.840 --> 00:47:43.669
+hardcore.ai.30x. cs: Eso es algo que les quería mostrar ahorita
+
+437
+00:47:44.420 --> 00:47:53.079
+hardcore.ai.30x. cs: efectivamente 1, o sea, yo lo hago de esta forma solamente para mostrarles, pero yo no lo hago así.
+
+438
+00:47:53.540 --> 00:48:09.159
+hardcore.ai.30x. cs: Para los proyectos de las cosas importantes, yo voy sección por sección, le digo, vamos una por una dime, está analiza, acá compara aquí y haz un research de esta parte ya está perfecto. Vamos a la siguiente pla pla Pla. Pla. Pla.
+
+439
+00:48:09.220 --> 00:48:15.960
+hardcore.ai.30x. cs: Es la forma de construirlo. Pero con esto ustedes tienen, como ya la lógica completa el camino completo.
+
+440
+00:48:16.380 --> 00:48:18.880
+hardcore.ai.30x. cs: Preguntas dudas, inquietudes.
+
+441
+00:48:23.000 --> 00:48:32.940
+Carlos Garcia: Dani una consulta precisamente al comentario que acabas de hacer, porque sugiere, es como ir sección por sección y no a nivel general como lo hiciste. ¿cuál es como la.
+
+442
+00:48:32.940 --> 00:48:33.760
+hardcore.ai.30x. cs: Porque.
+
+443
+00:48:33.760 --> 00:48:35.320
+Carlos Garcia: La diferencia real.
+
+444
+00:48:35.470 --> 00:48:38.390
+hardcore.ai.30x. cs: Por el 2 2 cosas.
+
+445
+00:48:40.100 --> 00:48:44.880
+hardcore.ai.30x. cs: La primera es el a contability, o sea.
+
+446
+00:48:46.170 --> 00:48:50.169
+hardcore.ai.30x. cs: quien está poniendo el pellejo aquí con esto que se está haciendo es 1
+
+447
+00:48:50.800 --> 00:48:53.629
+hardcore.ai.30x. cs: en donde lo vaya a presentar en la compañía o en donde sea.
+
+448
+00:48:54.260 --> 00:48:56.060
+hardcore.ai.30x. cs: No es Claude Code es 1.
+
+449
+00:48:57.260 --> 00:49:09.310
+hardcore.ai.30x. cs: Y no es lo mismo coger un documento completo de 20 páginas que te hizo y darle una leída. Y con eso irte a tu haber construido cada párrafo de ese documento.
+
+450
+00:49:09.910 --> 00:49:15.910
+hardcore.ai.30x. cs: junto con todas las sugerencias y todo lo que te da la gente o los multi agentes que vas a tener Ahí
+
+451
+00:49:17.350 --> 00:49:27.229
+hardcore.ai.30x. cs: sí es. Es por eso. Entonces tú vas a tener un entendimiento profundo y vas a poder justificar cada línea del documento es la primera.
+
+452
+00:49:27.660 --> 00:49:30.279
+hardcore.ai.30x. cs: ¿qué te parece esa esa primera justificación?
+
+453
+00:49:30.940 --> 00:49:32.550
+Carlos Garcia: No, o sea.
+
+454
+00:49:33.110 --> 00:49:51.189
+Carlos Garcia: totalmente de acuerdo, O sea, de hecho, cuando estaba leyendo el mío, si lo que tú dices como es tan largo, O sea, es tan denso y muy bueno, pero muy denso. ¿puede 1 obviar cosas que de pronto no debió obviar desde el entendimiento del negocio de una
+
+455
+00:49:52.130 --> 00:49:56.909
+Carlos Garcia: claro. Lo veo 1 como tan bonito que puede que no necesariamente esté bien.
+
+456
+00:49:57.210 --> 00:49:57.890
+hardcore.ai.30x. cs: Slow Simpson.
+
+457
+00:49:57.890 --> 00:50:00.150
+Carlos Garcia: Uno comete errores.
+
+458
+00:50:00.400 --> 00:50:01.649
+hardcore.ai.30x. cs: Exacto. En cambio.
+
+459
+00:50:01.650 --> 00:50:06.869
+Carlos Garcia: Y ahí es donde está el valor del trabajo de 1 por encima del trabajo de la gente.
+
+460
+00:50:07.020 --> 00:50:12.100
+hardcore.ai.30x. cs: Claro cuando tú vas sección por sección, tú eres más crítico.
+
+461
+00:50:12.220 --> 00:50:18.909
+hardcore.ai.30x. cs: Y tú le dices a ver, espérate cómo. Así que por y ves tú por qué o es, sabes esto? No lo entiendo bien. Explícamelo mejor
+
+462
+00:50:19.060 --> 00:50:21.239
+hardcore.ai.30x. cs: explícamelo con papayas.
+
+463
+00:50:22.850 --> 00:50:24.470
+hardcore.ai.30x. cs: Y ahí ya entendí.
+
+464
+00:50:25.560 --> 00:50:32.470
+hardcore.ai.30x. cs: Pero entonces, ¿por qué lo vamos a meter así? ¡ah! Entonces nadie metámolo por el otro lado, o sea, ese tipo de experiencia es la que hay que generar. Ok.
+
+465
+00:50:33.110 --> 00:50:42.440
+hardcore.ai.30x. cs: Y la segunda razón, además de la de la contabilidad, es porque eleva muchísimo la calidad
+
+466
+00:50:43.840 --> 00:50:53.799
+hardcore.ai.30x. cs: eleva mucho, porque cuando tú empiezas a criticar y a preguntar, él dice: ah, sí, me faltó esto así. Voy y busco más tran tran tran tran.
+
+467
+00:50:54.050 --> 00:51:07.320
+hardcore.ai.30x. cs: Y sobre todo, cuando lo más interesante, lo más interesante que ustedes se van a asombrar si lo hacen como le estoy diciendo es cuando la de ustedes le piden que convoque a un panel de 5 expertos
+
+468
+00:51:08.030 --> 00:51:10.399
+hardcore.ai.30x. cs: en cada parte donde ustedes va a analizar.
+
+469
+00:51:10.890 --> 00:51:17.980
+hardcore.ai.30x. cs: porque se van a dar cuenta que les trae perspectivas muy diferentes que les van, que le van a enriquecer bastante.
+
+470
+00:51:18.400 --> 00:51:24.629
+hardcore.ai.30x. cs: Lo que ustedes están pensando, ¿no? Y eso el el elen no te lo da a la primera.
+
+471
+00:51:25.200 --> 00:51:29.749
+hardcore.ai.30x. cs: Tienes que pedirle que te dé perspec que te ponga, le dices pon a correr
+
+472
+00:51:30.530 --> 00:51:38.990
+hardcore.ai.30x. cs: agentes en paralelo. Necesito 5 expertos en la materia mundiales. Tú identifícalos y a cada 1 lo pones a correr en paralelo como un agente
+
+473
+00:51:39.140 --> 00:51:53.650
+hardcore.ai.30x. cs: y que, y y y diles que revisen todo el contexto, Mis documentos que revisen los research todo y que me hagan una crítica, una recomendación que entre ellos se pongan de acuerdo y me den la recomendación final, lo que sea.
+
+474
+00:51:54.020 --> 00:52:00.180
+hardcore.ai.30x. cs: Pero verán que la diferencia es muchísima en cuanto a
+
+475
+00:52:01.010 --> 00:52:06.360
+hardcore.ai.30x. cs: a la calidad de lo que se puede tener al final porque se agregan perspectivas Okay.
+
+476
+00:52:07.400 --> 00:52:08.830
+hardcore.ai.30x. cs: Esa es la segunda razón.
+
+477
+00:52:10.470 --> 00:52:15.899
+hardcore.ai.30x. cs: Bueno, las preguntas tradicionales. Chicos, ¿Cómo lo vieron?
+
+478
+00:52:16.370 --> 00:52:28.220
+isaac Ramirez: Buenísimo pregunta. Yo ahorita estaba. Te quería preguntar si es buena práctica lo que estaba pensando hacer o está mal, y es. Yo tengo un cowork.
+
+479
+00:52:28.280 --> 00:52:42.959
+isaac Ramirez: pues todo el contexto que te estaba comentando, ahorita de lo que ya estaba haciendo, que me dicen, empieza desde 0. Está mal que yo, desde el co work, que ya lo estaba haciendo, ahorita. Es darle ese contexto y sacar los Md y hacer el Deep Research, pero estaría muy sesgado con lo que ya construí,
+
+480
+00:52:43.030 --> 00:52:46.059
+isaac Ramirez: o más bien creo, un nuevo chat, y podemos meterle todo desde un inicio.
+
+481
+00:52:47.640 --> 00:52:51.090
+isaac Ramirez: No sé, no sé si me me me hice entender.
+
+482
+00:52:51.930 --> 00:52:53.770
+hardcore.ai.30x. cs: O sea, tu punto aquí, es
+
+483
+00:52:54.050 --> 00:52:58.270
+hardcore.ai.30x. cs: cómo elevo la calidad y objetividad de los Deep Research.
+
+484
+00:52:59.130 --> 00:53:16.900
+isaac Ramirez: Correcto. Exacto, Exacto. No lo quiero sesgar con lo que, pues ya tengo un montón de archivos ya y las carpetas, pues tengo muchos. M. D. Todas las interacciones que he venido haciendo para el M. V, P. Como tengo otros, son un Cowork como de base de conocimiento.
+
+485
+00:53:16.980 --> 00:53:21.640
+hardcore.ai.30x. cs: ¿cuál es mi sugerencia? Es exactamente lo que les mostré. Primero.
+
+486
+00:53:22.170 --> 00:53:28.079
+hardcore.ai.30x. cs: coges toda esa información para crear un único documento que es el production Word.
+
+487
+00:53:29.720 --> 00:53:32.239
+hardcore.ai.30x. cs: porque es la primera versión. Generas el produc vision work.
+
+488
+00:53:32.240 --> 00:53:33.680
+isaac Ramirez: El borrador. ¿sí? Ok.
+
+489
+00:53:33.680 --> 00:53:38.449
+hardcore.ai.30x. cs: El de borrador porque ya condensa lo que tú tienes ahora.
+
+490
+00:53:40.030 --> 00:53:45.810
+hardcore.ai.30x. cs: Evidentemente, va a estar sesgado El Diepy Search porque va a tener un foco de búsqueda.
+
+491
+00:53:45.950 --> 00:53:49.690
+hardcore.ai.30x. cs: pero por lo mismo lanzamos 2 antagónicos.
+
+492
+00:53:50.090 --> 00:53:50.680
+isaac Ramirez: Sí.
+
+493
+00:53:50.850 --> 00:53:56.059
+hardcore.ai.30x. cs: Uno que coge todo eso y lo valida y otro que coge todo eso. Y lo critica
+
+494
+00:53:57.300 --> 00:54:10.129
+hardcore.ai.30x. cs: cuando digo todo Eso es lo que ya está, no en toda la cantidad de cosas que le metiste, sino lo que ya está condensado en el prosvision board porque un input para un deep research no puede ser un montón de archivos. Eso está mal.
+
+495
+00:54:10.340 --> 00:54:12.869
+hardcore.ai.30x. cs: Un deep research es enfocado
+
+496
+00:54:13.140 --> 00:54:19.669
+hardcore.ai.30x. cs: Y si no, no no hace la primera tarea, y para resultado, le tienes que dar al menos el draft del production World.
+
+497
+00:54:20.360 --> 00:54:23.029
+isaac Ramirez: Perfecto. Dale Ani era eso. Muchas gracias.
+
+498
+00:54:23.580 --> 00:54:24.430
+hardcore.ai.30x. cs: Mhm.
+
+499
+00:54:25.100 --> 00:54:26.690
+hardcore.ai.30x. cs: ¿alguna otra pregunta? Chicos?
+
+500
+00:54:32.200 --> 00:54:33.950
+hardcore.ai.30x. cs: Okay, listo?
+
+501
+00:54:35.210 --> 00:54:37.100
+hardcore.ai.30x. cs: Bueno, nos echamos una horita.
+
+502
+00:54:37.100 --> 00:54:39.939
+SONIA TRONCOSO DIAZ: Qué pena? Dani: Un segundito? Buenas noches.
+
+503
+00:54:40.240 --> 00:54:41.160
+hardcore.ai.30x. cs: Buenas noches.
+
+504
+00:54:41.160 --> 00:54:42.560
+SONIA TRONCOSO DIAZ: Claro
+
+505
+00:54:42.560 --> 00:55:01.739
+SONIA TRONCOSO DIAZ: cuando 1 está, digamos, redactando su proyecto o, bueno, inicialmente, como en mi proyecto, es como muy de desarrollo y tiene que estar muy apoyado con la parte de comunicación de la infraestructura, pues la arquitectura externa
+
+506
+00:55:02.060 --> 00:55:21.590
+SONIA TRONCOSO DIAZ: es bueno al principio incluirle bases en tal tal tal o mejor, digamos, Bity Peak, con fibra y con no sé qué o es mejor dejarlo, que estará abierta La sugerencia, todo lo que me pueda aportar en donde pronto haya otra posibilidad de
+
+507
+00:55:21.690 --> 00:55:26.399
+SONIA TRONCOSO DIAZ: de solución y no como la que yo estoy planteando en cuanto a herramientas externas.
+
+508
+00:55:27.660 --> 00:55:35.559
+hardcore.ai.30x. cs: Okay en esa también es una pregunta muy interesante, porque
+
+509
+00:55:36.460 --> 00:55:46.260
+hardcore.ai.30x. cs: al principio, al principio, en lo que estamos haciendo en este momento no es importante pensar en la solución.
+
+510
+00:55:48.850 --> 00:55:52.400
+hardcore.ai.30x. cs: Y cuando tú dices voy a usar esto y esto, y esto
+
+511
+00:55:52.670 --> 00:55:57.480
+hardcore.ai.30x. cs: solamente lo haces cuando son restricciones absolutas.
+
+512
+00:55:58.300 --> 00:56:14.189
+hardcore.ai.30x. cs: como por ejemplo, vas a construir un una solución para un problema en tu compañía, y ahí tienes. App: y tienen Saves Force, o tienen la base de datos X, que es el core del banco en Co en Covid o en lo que sea.
+
+513
+00:56:14.650 --> 00:56:16.830
+hardcore.ai.30x. cs: Entonces esas son restricciones.
+
+514
+00:56:17.070 --> 00:56:22.710
+hardcore.ai.30x. cs: Y eso sí hay que meterlas, ¿sí? Pero cuando son y
+
+515
+00:56:23.310 --> 00:56:29.180
+hardcore.ai.30x. cs: herramientas o infraestructura que tú dices, yo creo que podría con eso podría quedar bien.
+
+516
+00:56:29.890 --> 00:56:38.510
+hardcore.ai.30x. cs: pero no es una restricción como tal. Entonces, más bien, no se la mencionas al principio en esta etapa del proceso concéntrate es en el problema solo el problema.
+
+517
+00:56:39.810 --> 00:56:43.040
+hardcore.ai.30x. cs: El problema y las restricciones absolutas
+
+518
+00:56:44.270 --> 00:56:50.310
+hardcore.ai.30x. cs: sí sí te hace sentido. O, por otro lado.
+
+519
+00:56:50.630 --> 00:56:51.770
+SONIA TRONCOSO DIAZ: Sí, Sí, Sí.
+
+520
+00:56:53.090 --> 00:56:55.030
+hardcore.ai.30x. cs: Perfecto. Diego.
+
+521
+00:56:56.370 --> 00:56:58.520
+Diego Gomez: Yo tengo una duda respecto a
+
+522
+00:56:59.260 --> 00:57:08.069
+Diego Gomez: que vale la pena desarrollar en este proyecto si no puedo tener varias ideas, pero cuáles son las más enriquecedoras o qué criterio 1 puede usar para que el aprendizaje sea
+
+523
+00:57:08.500 --> 00:57:22.410
+Diego Gomez: mayor. O sea, es como el criterio que a veces me me genera duda. Yo puedo decir, esto es útil en la empresa, o esto me puede servir. Entonces, como, la primera pregunta es: ¿qué puede darle pistas a 1 de que sirva para que el curso se aproveche mejor.
+
+524
+00:57:22.570 --> 00:57:25.939
+Diego Gomez: Y la otra pregunta, pues si quieres contestar, si te la doy.
+
+525
+00:57:26.430 --> 00:57:33.750
+hardcore.ai.30x. cs: Listo con respecto a esa. Mi principal recomendación es analicen el impacto
+
+526
+00:57:34.130 --> 00:57:38.250
+hardcore.ai.30x. cs: que va a tener. No importa si el proyecto es grande o chiquito no importa
+
+527
+00:57:39.440 --> 00:57:43.390
+hardcore.ai.30x. cs: ustedes. Guíense por el impacto. O sea, si ustedes saben
+
+528
+00:57:43.750 --> 00:57:51.059
+hardcore.ai.30x. cs: que eso que van a construir, si es para una compañía, la va a romper en la compañía, o sea, va va a ser un antes y un después
+
+529
+00:57:51.760 --> 00:57:57.460
+hardcore.ai.30x. cs: va a elevar el revenue en tanto va a disminuir los costos. En tanto le va a a le va, a.
+
+530
+00:57:57.600 --> 00:58:00.649
+hardcore.ai.30x. cs: mejor dicho, arreglar la vida a media compañía.
+
+531
+00:58:01.860 --> 00:58:05.090
+hardcore.ai.30x. cs: Lo hago y me meto de cabeza
+
+532
+00:58:05.850 --> 00:58:14.120
+hardcore.ai.30x. cs: y voy a aprender mucho porque voy a estar porque voy a estar supremamente motivado y a la vez presionado
+
+533
+00:58:14.370 --> 00:58:16.650
+hardcore.ai.30x. cs: para sacar esa vaina impecable.
+
+534
+00:58:18.470 --> 00:58:19.410
+Diego Gomez: ¿y ahora, qué.
+
+535
+00:58:19.410 --> 00:58:21.100
+hardcore.ai.30x. cs: Ese es. Ese es el Driver.
+
+536
+00:58:21.500 --> 00:58:31.360
+hardcore.ai.30x. cs: Eso te va a llevar a esforzarte muchísimo. Y cuando 1 se esfuerza mucho, aprende cuando las cosas son fáciles. No aprende. Si se dan cuenta la fricción cognitiva se llama eso.
+
+537
+00:58:33.880 --> 00:58:39.300
+Diego Gomez: Listo? Y Y la segunda pregunta que también va en esa línea es entre producto interno
+
+538
+00:58:39.480 --> 00:58:56.970
+Diego Gomez: y producto nuevo. Digamos como que yo yo tengo esa disyuntiva. Yo soy el C E o de una compañía, y y yo podría decir no, pues ser una pregunta del público. ¿a quién voy a convencer, pues al final yo, pues tengo una junta directiva, pero yo puedo, digamos como que decir bastante qué hacer, ¿no? O sea, yo, por ejemplo, tengo pensado como
+
+539
+00:58:57.130 --> 00:59:06.269
+Diego Gomez: una fábrica de agentes comerciales a que alguien pueda ponerle su contexto y sus cosas y sus conversaciones exitosas, y no, y que cualquier
+
+540
+00:59:06.270 --> 00:59:26.200
+Diego Gomez: y y que, digamos, cualquier comercial, la compañía pueda configurar el suyo o el director configure 1 y lo pueda hacer, entonces yo digo, bueno, eso internamente. Pues sí, se puede hacer y hay que convencer, pero no sé si puede ser en el momento más enriquecedor pensarlo como un producto que le pueda servir a cualquier compañía que cargue su su contexto, sus productos, sus precios, todo su su Prompt.
+
+541
+00:59:26.200 --> 00:59:27.359
+Diego Gomez: pusistem Prompt.
+
+542
+00:59:27.360 --> 00:59:33.010
+Diego Gomez: y no sé qué podría ser más enriquecedor o o da igual o o no sé como ahí que puede servir.
+
+543
+00:59:35.400 --> 00:59:38.530
+hardcore.ai.30x. cs: No, no, No estoy seguro si te entendí bien.
+
+544
+00:59:38.780 --> 00:59:39.650
+hardcore.ai.30x. cs: No sé.
+
+545
+00:59:39.650 --> 00:59:42.310
+Diego Gomez: Entre hacer algo interno para una compañía.
+
+546
+00:59:43.130 --> 00:59:51.610
+Diego Gomez: o sea, entre las 2 opciones, algo interno, el el la guía interna o la guía de producto nuevo? Pues como que
+
+547
+00:59:51.740 --> 01:00:01.710
+Diego Gomez: porque digamos, yo puedo decir en mi caso, pues por ser el C e o decir, bueno, no, si, Pues es que yo sería el que lo aprueba, yo sería el que digo que sí, y pues no no hay como tanto
+
+548
+01:00:02.100 --> 01:00:13.299
+Diego Gomez: mérito ahí o no? O de pronto, sí, Pues no importa. Hágalo ahí o o apúntele más a hacerlo como un producto novedoso para el mercado y todo, No sé entre esos 2 templates cuál usar en este caso
+
+549
+01:00:13.540 --> 01:00:15.310
+Diego Gomez: o que agregue más valor o.
+
+550
+01:00:15.540 --> 01:00:21.170
+hardcore.ai.30x. cs: Cuando 1 mismo es el que sufre el problema. Es aún mejor.
+
+551
+01:00:21.410 --> 01:00:22.630
+hardcore.ai.30x. cs: Es más fácil
+
+552
+01:00:22.790 --> 01:00:35.770
+hardcore.ai.30x. cs: y más rápido, porque tú mismo validas de inmediato. O sea, no es que no es que 1 deje de aprender, no, o sea claro, 1 interactúa con la gente y aprende a interactuar con la gente cuando cuando no ha tenido ese tipo de experiencias.
+
+553
+01:00:36.140 --> 01:00:43.250
+hardcore.ai.30x. cs: Entonces hay un aprendizaje ahí. Pero en tu caso, mi recomendación es vete por el problema que mejor conoces
+
+554
+01:00:43.360 --> 01:00:47.769
+hardcore.ai.30x. cs: y que, mejor sabes, tú mismo, validar que el resultado es satisfactorio.
+
+555
+01:00:48.300 --> 01:00:49.760
+Diego Gomez: Aristocracia.
+
+556
+01:00:50.940 --> 01:00:51.950
+hardcore.ai.30x. cs: Ana Paulina.
+
+557
+01:00:55.760 --> 01:00:57.189
+ANA PAULINA: Hola. Buenas noches.
+
+558
+01:00:57.390 --> 01:01:10.599
+ANA PAULINA: Sí, mira la verdad, pues tengo una idea aquí, pues para el tema de la empresa, y quería preguntarte si es viable. Sí, la idea es realizar una optimización de la mesa de ayuda en
+
+559
+01:01:10.600 --> 01:01:21.510
+ANA PAULINA: mediante la E a Co. La I a generativa. Sí, Actualmente, nosotros en la compañía tenemos un Whatsapp por el cual se centraliza toda la parte de soporte.
+
+560
+01:01:21.750 --> 01:01:26.569
+ANA PAULINA: Todo lo que tiene que ver con infraestructura, software, conectividad.
+
+561
+01:01:26.710 --> 01:01:33.210
+ANA PAULINA: Y pues la idea es que podamos nosotros utilizar toda esa información histórica del Whatsap
+
+562
+01:01:33.660 --> 01:01:51.149
+ANA PAULINA: para generar soluciones rápidas a a a contextos a los que ya se les ha dado soluciones antes que el mismo se retroalimente de todo el histórico que tiene ese Whatsapp respecto, pues, a los problemas que se han presentado y, obviamente, las soluciones que se han dado para poder
+
+563
+01:01:51.200 --> 01:02:08.889
+ANA PAULINA: dar una respuesta más rápida en el momento de que se presenta un evento y no tengamos que pues, esperar a que la parte humana se encargue de de dar una respuesta o tenga el momento para dar la respuesta, sino que se pueda ir generando de la misma información del Whatsap.
+
+564
+01:02:08.930 --> 01:02:12.019
+ANA PAULINA: Esa es la pregunta: Si es viable el proyecto.
+
+565
+01:02:12.600 --> 01:02:18.760
+hardcore.ai.30x. cs: Absolutamente. Y es ese tipo de proyectos. Me encantan ¿Por qué
+
+566
+01:02:19.020 --> 01:02:21.220
+hardcore.ai.30x. cs: pueden tener un M. V P: rápido.
+
+567
+01:02:22.150 --> 01:02:24.799
+hardcore.ai.30x. cs: Pero la visión hace toda la diferencia.
+
+568
+01:02:25.950 --> 01:02:36.000
+hardcore.ai.30x. cs: Entonces, tú puedes decir, Okay, esto lo hacemos para que mejor en los tiempos, y
+
+569
+01:02:36.290 --> 01:02:40.209
+hardcore.ai.30x. cs: y chévere tiene una base de conocimiento y va respondiendo
+
+570
+01:02:40.750 --> 01:02:45.730
+hardcore.ai.30x. cs: chévere. Le puedes decir, sabe qué es un sistema que aprende por sí mismo.
+
+571
+01:02:46.730 --> 01:02:55.039
+hardcore.ai.30x. cs: entonces propones las respuestas, Pero cuando, pero las respuestas las revisa una persona de nivel, 1 o de nivel, 2 o de nivel 3, lo que sea.
+
+572
+01:02:55.300 --> 01:03:07.809
+hardcore.ai.30x. cs: y y y las modifica, ta Ta ta y las envía. Entonces cuando ve cuando el sistema mira, eso aprende, y la próxima vez ya sabe cómo responder va automáticamente aprendiendo.
+
+573
+01:03:08.460 --> 01:03:12.870
+hardcore.ai.30x. cs: Después puede llegar a otro punto en el que tú dices sabes qué. Ahora.
+
+574
+01:03:13.200 --> 01:03:27.900
+hardcore.ai.30x. cs: muchos de esos tickets requieren acciones concretas que implican conectarse a ciertos sistemas, verificar unas bases de datos, revisar unos. K, p. Is, Y según eso tomar acciones, y eso lo hacen las personas. Pues más bien, ahora vamos a hacer agentes que hagan eso.
+
+575
+01:03:28.300 --> 01:03:30.110
+hardcore.ai.30x. cs: Entonces ya se va extendiendo.
+
+576
+01:03:30.220 --> 01:03:39.870
+hardcore.ai.30x. cs: pero arrancar con un M. V. P. Para este tipo de plataforma sería relativamente fácil, absolutamente manejable.
+
+577
+01:03:40.400 --> 01:03:46.980
+hardcore.ai.30x. cs: Y Y sí, te daría una una buena experiencia significativa y lo si lo podrías alcanzar a hacer
+
+578
+01:03:48.220 --> 01:03:50.559
+hardcore.ai.30x. cs: ese, Pues sí, mi recomendación.
+
+579
+01:03:50.560 --> 01:03:51.330
+ANA PAULINA: Gracias.
+
+580
+01:03:51.330 --> 01:03:54.280
+hardcore.ai.30x. cs: Berlín, Carlos.
+
+581
+01:03:56.480 --> 01:04:12.130
+Carlos Garcia: Dani, una una consultica es que estaba precisamente leyendo mi Deep Research y me está mostrando un riesgo en términos de tiempo me dice que 4 semanas es insuficiente. De acuerdo a lo que a todo lo que reviso.
+
+582
+01:04:12.260 --> 01:04:15.820
+Carlos Garcia: cómo debería abordar para mitigar ese riesgo activo.
+
+583
+01:04:18.950 --> 01:04:23.839
+Carlos Garcia: Y no veo como tan fácil como que quitarle, o como que el M. V, P.
+
+584
+01:04:24.470 --> 01:04:27.359
+Carlos Garcia: Volverlo o sea dejar un M: V: P:
+
+585
+01:04:28.240 --> 01:04:33.329
+Carlos Garcia: No sé si podría particionar la la idea mejor. De hecho, no sé si me.
+
+586
+01:04:33.570 --> 01:04:34.350
+hardcore.ai.30x. cs: Sí.
+
+587
+01:04:34.800 --> 01:04:35.470
+hardcore.ai.30x. cs: Mhm.
+
+588
+01:04:38.380 --> 01:04:48.090
+hardcore.ai.30x. cs: Usualmente los agentes, los ere lens te dan unas estimaciones
+
+589
+01:04:48.680 --> 01:04:55.020
+hardcore.ai.30x. cs: como si las cosas las fueras a hacer a la vieja usanza, incluso.
+
+590
+01:04:55.020 --> 01:04:55.860
+Carlos Garcia: Y no.
+
+591
+01:04:55.860 --> 01:05:01.750
+hardcore.ai.30x. cs: Digo, necesito todo este todo diseño, todo esto, generemos la especificación, arma el plan.
+
+592
+01:05:02.180 --> 01:05:08.439
+hardcore.ai.30x. cs: Y cuando abro el plan, me dice. Ah, sí, Miren esto. Nos demoramos una semana en esto. Dos semanas en esto, 3 semanas
+
+593
+01:05:08.620 --> 01:05:10.509
+hardcore.ai.30x. cs: y terminó haciendo todo en un día.
+
+594
+01:05:10.750 --> 01:05:12.090
+Jairo Marin: Es bueno para cotizar.
+
+595
+01:05:12.620 --> 01:05:18.160
+hardcore.ai.30x. cs: Está bueno para cotizar, sí, pero no para ejecutar.
+
+596
+01:05:18.460 --> 01:05:26.510
+hardcore.ai.30x. cs: Entonces, mi recomendación es: ve con el alcance completo hasta la estación 4 y 5,
+
+597
+01:05:27.460 --> 01:05:31.830
+hardcore.ai.30x. cs: y allí tú vas a. A. Y ustedes se van a dar cuenta
+
+598
+01:05:32.080 --> 01:05:38.930
+hardcore.ai.30x. cs: que el framework les va a diseccionar todo en unidades que son desacopladas.
+
+599
+01:05:39.130 --> 01:05:41.909
+hardcore.ai.30x. cs: Y ustedes van a poder decidir cuál unidad
+
+600
+01:05:42.330 --> 01:05:46.230
+hardcore.ai.30x. cs: van a ser capaces de completar en las siguientes 2 semanas.
+
+601
+01:05:46.410 --> 01:05:51.239
+hardcore.ai.30x. cs: porque en realidad de implementación e implementación sólo son 2 semanas
+
+602
+01:05:51.410 --> 01:05:56.170
+hardcore.ai.30x. cs: antes. Es pura especificación, arquitectura, diseño, que es lo que vamos a ver en las 2 primeras semanas.
+
+603
+01:05:56.550 --> 01:06:02.400
+hardcore.ai.30x. cs: y ahí tú decides, sí, pero vete con lo tienes. Pensado. Esa es mi recomendación.
+
+604
+01:06:02.400 --> 01:06:07.189
+Carlos Garcia: Dos 1 000 que yo sea. Por ahora, no me preocupo entre comillas.
+
+605
+01:06:07.190 --> 01:06:13.999
+hardcore.ai.30x. cs: En este momento, todavía no. Cuando vayamos más adelante de estaciones, estaciones 4 y 5. Ahí vas a acotar.
+
+606
+01:06:17.430 --> 01:06:18.630
+Carlos Garcia: Listo. Dany. Gracias.
+
+607
+01:06:19.400 --> 01:06:21.699
+hardcore.ai.30x. cs: Con gusto Jairo.
+
+608
+01:06:22.330 --> 01:06:30.450
+Jairo Marin: Lo dan y equipo. No sé, quiero, como una opinión de ustedes. Yo vengo del yo soy programador desde hace mucho vieja escuela
+
+609
+01:06:30.570 --> 01:06:33.379
+Jairo Marin: y me ha tocado mucha experiencia en el sector financiero.
+
+610
+01:06:33.800 --> 01:06:37.589
+Jairo Marin: Entonces cada 1 de los pulrriquest lo reviso al detalle.
+
+611
+01:06:38.070 --> 01:06:47.229
+Jairo Marin: entonces por eso venía yo de la escuela o de la metodología de pido método revísenlo muy, bueno, muy rápido, lo revisado y lo implementado.
+
+612
+01:06:47.680 --> 01:06:51.920
+Jairo Marin: Apenas empecé a probar los agentes nada más. Creo que fue ayer
+
+613
+01:06:52.290 --> 01:06:56.950
+Jairo Marin: listo, créeme, una pipa para hacer tal cosa Dos minutos ya estaba, pero
+
+614
+01:06:57.100 --> 01:07:06.830
+Jairo Marin: quieres que te cree un Whatsapp que haga tal cosa siguiente: siga. Además de eso, cree en lo que siguiente siga eso, está muy bueno, tan tan tan tan. Y
+
+615
+01:07:07.090 --> 01:07:20.360
+Jairo Marin: entonces no sé cómo cambiar mi mentalidad, que ya viene a través de tantos años en dejar una gente trabajando por la noche, que es lo que ustedes dicen, es déjelo, trabajarlo, que mañana llegue. Y yo mañana no voy a poder revisar todo eso.
+
+616
+01:07:20.360 --> 01:07:23.289
+hardcore.ai.30x. cs: Jairo. A eso viniste a Hard, Corea.
+
+617
+01:07:23.570 --> 01:07:32.590
+hardcore.ai.30x. cs: justamente a a eso, a aprender a poder delegar con confianza. Relativamente
+
+618
+01:07:32.890 --> 01:07:37.700
+hardcore.ai.30x. cs: porque te vas a dar cuenta que tampoco es dejar a una gente que haga lo que se le dé la gana.
+
+619
+01:07:38.170 --> 01:07:44.369
+hardcore.ai.30x. cs: Eso es bytecolding y nosotros no hacemos. Somos enemigos del by coding aquí,
+
+620
+01:07:44.810 --> 01:07:49.659
+hardcore.ai.30x. cs: porque aquí hay profesionales del desarrollo de software y hay que hacer. Es ingeniería.
+
+621
+01:07:49.980 --> 01:07:52.240
+hardcore.ai.30x. cs: Eso es lo que vas a aprender a hacer. En hardcore viaje.
+
+622
+01:07:52.360 --> 01:07:56.619
+hardcore.ai.30x. cs: Le vas a dar, le lo vas a llenar A la gente de restricciones.
+
+623
+01:07:57.390 --> 01:08:00.239
+hardcore.ai.30x. cs: Le vas a decir que por aquí tiene que irse.
+
+624
+01:08:01.380 --> 01:08:03.090
+hardcore.ai.30x. cs: Y cuando ya lo sueltes.
+
+625
+01:08:03.430 --> 01:08:27.780
+hardcore.ai.30x. cs: te vas a dar cuenta que gracias a los Arneses. El mismo agente va a decir, ah como yo verifico que voy bien, Ok, listo cuando ya he hecho una un deploy en Staging que tengo que hacer pruebas en Tween completicas, como las hago. Mira. Aquí está. Sí, siempre siempre lo vas a hacer. Listo, trata trata trata resultados satisfactorio. Okay. Ahora voy a hacer este ya otro chequeo. Tran Cuando ya esté así, entonces estamos listos para producción manda el Puck Request
+
+626
+01:08:27.810 --> 01:08:29.390
+hardcore.ai.30x. cs: para producción y yo lo reviso.
+
+627
+01:08:31.470 --> 01:08:32.620
+Jairo Marin: Perfecto. Muchas gracias.
+
+628
+01:08:32.620 --> 01:08:34.720
+hardcore.ai.30x. cs: Ese ese tipo de cosas visto bien.
+
+629
+01:08:35.870 --> 01:08:36.770
+hardcore.ai.30x. cs: Darío.
+
+630
+01:08:37.460 --> 01:08:43.560
+Dario Arteaga Villalba: Sí, Yo Yo creo que hay para agregar a tu a tu respuesta. Y como 1 cambia ese mindset, es como
+
+631
+01:08:44.300 --> 01:08:50.359
+Dario Arteaga Villalba: el trabajo de echar código siempre ha sido operativo más que estratégico.
+
+632
+01:08:50.990 --> 01:08:53.419
+Dario Arteaga Villalba: ¿cierto? Entonces esa es la ventaja
+
+633
+01:08:53.560 --> 01:09:13.199
+Dario Arteaga Villalba: de la gentic loop de ese corazón de de de esa iteración tan tan rápida por 10. Entonces, ¿es eso? O sea, yo creo que la forma de cambiar eso en Mindset es como, no sé. Yo tengo que saber delegar ese ese ese ese trabajo operativo que muchas veces mamo cierto al aplicar pruebas al al moquear
+
+634
+01:09:13.450 --> 01:09:16.299
+Dario Arteaga Villalba: al saber que puedo delegarlo a algo mucho más
+
+635
+01:09:16.520 --> 01:09:20.330
+Dario Arteaga Villalba: de mayor impacto o aplicar ese esfuerzo a algo de más impacto.
+
+636
+01:09:20.490 --> 01:09:27.259
+Dario Arteaga Villalba: Yo creo que en lo personal fue algo que me que me me ayudó mucho, como que a cambiar ese ese maíz.
+
+637
+01:09:28.700 --> 01:09:34.050
+hardcore.ai.30x. cs: Súper? José, tú, Co: tú, ¿cómo lo ves? ¿cómo ¿Cómo le responderías a
+
+638
+01:09:34.350 --> 01:09:36.900
+hardcore.ai.30x. cs: Iron es cómo cambiar el Mindset.
+
+639
+01:09:39.100 --> 01:09:40.379
+Jose Alanya: May se.
+
+640
+01:09:41.680 --> 01:09:52.599
+hardcore.ai.30x. cs: Claro, porque decía que venía ya programando de años a la vieja usanza y ahora ve que le ma y de cualquier cosa, un A, P I y se la tiene en 2 min, ¿no? O sea.
+
+641
+01:09:52.600 --> 01:09:58.199
+Jose Alanya: A mí me pasó, ¿ Me pasó al el año pasado. Entonces comencé a
+
+642
+01:09:58.900 --> 01:10:00.990
+Jose Alanya: y te da, por ejemplo, con Fikma
+
+643
+01:10:01.210 --> 01:10:05.719
+Jose Alanya: le decía que me haga esta interfaz y la desarrollas rápido.
+
+644
+01:10:06.420 --> 01:10:09.509
+Jose Alanya: Y pasaba a otra pantalla, y lo hacía rápido.
+
+645
+01:10:10.380 --> 01:10:16.210
+Jose Alanya: y no tenía como decirte el término que dice: ahorita hablando a dani los arneses.
+
+646
+01:10:16.590 --> 01:10:21.529
+Jose Alanya: Y cuando miraba el código, te hacía cualquier código, o sea, te te dejaba
+
+647
+01:10:21.670 --> 01:10:26.739
+Jose Alanya: código como para espaguetis, por decirlo así. Y pero funcionaba visualmente. Funcionaba.
+
+648
+01:10:27.350 --> 01:10:31.889
+Jose Alanya: Pero me abrumaba también porque tenía tanto código que revisar y reflectorizar
+
+649
+01:10:32.230 --> 01:10:35.180
+Jose Alanya: que comencé a investigar. Y dije, no sabes qué mejor
+
+650
+01:10:35.400 --> 01:10:42.429
+Jose Alanya: lo controlo. Y hago unos esquís como para que tenga este tipo de, no sé de guía de estándares.
+
+651
+01:10:42.690 --> 01:10:50.879
+Jose Alanya: pero al comienzo siempre me me abrumé, no, porque tanto que yo tenía tanto cuando tenía tenía que revisar, aparte de revisar los perros de otros chicos.
+
+652
+01:10:51.570 --> 01:10:59.930
+Jose Alanya: Entonces lo que hice fue un poco escuchar a que no, no de no darle todo la potestad a la gente, sino controlarlo
+
+653
+01:11:00.050 --> 01:11:12.730
+Jose Alanya: no ahí. Comencé a controlar y también controlar mi ánimo, porque me quedé hasta tarde, no me quedaba tratar de voy antes de avanzar el cuello y sigue ahí sigue ahí. Hasta las 12, sigue ahí. Esto sale avanzando avanzando. Y dije, no, no, no, no, Acá paro.
+
+654
+01:11:13.320 --> 01:11:16.839
+Jose Alanya: Tengo que poner a un padre decir, sabes, que termine este código.
+
+655
+01:11:16.960 --> 01:11:22.610
+Jose Alanya: crear un skil para que lo verifique paso a paso paso a paso.
+
+656
+01:11:22.760 --> 01:11:34.579
+Jose Alanya: Y de ahí cambió mi imagen solo, o sea, que yo ya mismo lo a la gente lo controlan. Es como después se hablan Arneses. No es como el caballo que si tú no lo pones, a veces no lo controlas. Se te va a desbocar y te va a ir corriendo.
+
+657
+01:11:34.970 --> 01:11:37.979
+Jose Alanya: Entonces, como ya yo no lo vi más que todo.
+
+658
+01:11:38.190 --> 01:11:48.989
+Jose Alanya: controlar con Arneses para que no se me no me descontrole lo que estoy construyendo y tampoco al equipo, porque el equipo también se comenzó a abrumar. ¿no? Hoy José Mira, me has hecho todo rápido, pero el código
+
+659
+01:11:49.260 --> 01:12:00.539
+Jose Alanya: estaba una chit, por decirlo así. No. O sea, tenemos que controlar eso. Y ahí es donde la gente comenzó a cambiar su manzana y sol ahora es atrás. No, ya no tú correas para correas, sino con
+
+660
+01:12:00.640 --> 01:12:07.010
+Jose Alanya: analizas, el con tus carnes, vas a crecer, qué o qué qué experimento vas a hacer. Y de ahí tú comiste a codear.
+
+661
+01:12:07.330 --> 01:12:15.230
+Jose Alanya: pero con ingeniería. Todo. Como dije, como dice Dani prácticas, di diseño, dying, lines.
+
+662
+01:12:15.410 --> 01:12:23.349
+Jose Alanya: Checkpoint, a nivel de esquí para que verifique buenísima. Entonces, eso es lo que yo puedo decir. Por experiencia de.
+
+663
+01:12:25.440 --> 01:12:27.420
+hardcore.ai.30x. cs: Bien, Perfecto.
+
+664
+01:12:27.640 --> 01:12:30.809
+hardcore.ai.30x. cs: ¿cómo la ves Jairo: si está aclarada la duda.
+
+665
+01:12:32.340 --> 01:12:37.300
+Jairo Marin: Sí. Muchas gracias. ¡qué pena vamos En la primera clase también pua.
+
+666
+01:12:37.920 --> 01:12:41.450
+hardcore.ai.30x. cs: De acuerdo de acuerdo Listo, Óscar.
+
+667
+01:12:42.930 --> 01:12:47.490
+Oscar R: Sí me preguntaba muy a este tema y
+
+668
+01:12:47.710 --> 01:12:51.349
+Oscar R: de de los agentes en sistemas críticos, por ejemplo.
+
+669
+01:12:51.670 --> 01:12:56.520
+Oscar R: que tenga que ver con dinero o con una decisión que va a tratar algo crítico.
+
+670
+01:12:57.010 --> 01:13:02.799
+Oscar R: Digamos, yo tengo 3 ideas. Una de ellas es en el tema de inversiones a largo plazo, o sea.
+
+671
+01:13:03.300 --> 01:13:11.189
+Oscar R: que un haya agentes cuantitativos cualitativos y otros que sean. El el abogado del diablo
+
+672
+01:13:11.360 --> 01:13:26.570
+Oscar R: que que toma la decisión de los otros agentes en el tema de de toda esa información que recolectó sobre, por ejemplo, un un portafolio a largo plazo, no unos instrumentos financieros. ¿cómo re balancear? Entonces la idea es que él haga un análisis.
+
+673
+01:13:26.770 --> 01:13:29.150
+Oscar R: todo eso y me dé una propuesta.
+
+674
+01:13:29.430 --> 01:13:35.109
+Oscar R: pero entonces estoy pensando en que esa propuesta la valide un humano antes de que la ejecute.
+
+675
+01:13:36.580 --> 01:13:38.770
+Oscar R: porque, pues no puedo dejar.
+
+676
+01:13:39.180 --> 01:13:45.560
+Oscar R: o sea, en estos temas de dinero, increticidad o sistemas críticos. Siempre tiene que haber el final, un humano porque
+
+677
+01:13:45.890 --> 01:13:51.409
+Oscar R: el humano tiene que validar eso, y porque es el que va a hacerse responsable de esa decisión de esa guía
+
+678
+01:13:51.690 --> 01:13:55.380
+Oscar R: o decía gente cómo manejar ese tema y, por ejemplo.
+
+679
+01:13:55.560 --> 01:14:02.210
+Oscar R: en este caso, del portafolio de inversiones a largo plazo que hubo un rebalanCEO, y él me dijo haga esto.
+
+680
+01:14:03.100 --> 01:14:08.580
+Oscar R: o sea, Yo no lo dejo que vaya y lo haga, sino que me dice esto es por esto. Y esto
+
+681
+01:14:08.810 --> 01:14:12.069
+Oscar R: el abogado del diablo gente tal me dijo que
+
+682
+01:14:12.570 --> 01:14:23.150
+Oscar R: que esto está bien. Esto está bien y por eso decidí esto. Entonces, mi recomendación es esta: la ejecuto o no, pero yo la miro, la veo y le digo sí, ejecuten o la rechazo.
+
+683
+01:14:24.800 --> 01:14:33.869
+Oscar R: ¿es esa intervención humana necesaria en todos estos sistemas de críticos o financieros de dinero de que algo que va a afectar a algo
+
+684
+01:14:35.110 --> 01:14:36.210
+Oscar R: críticamente.
+
+685
+01:14:38.630 --> 01:14:42.420
+hardcore.ai.30x. cs: Y esa también es una gran pregunta.
+
+686
+01:14:42.930 --> 01:14:47.220
+hardcore.ai.30x. cs: porque todo el tiempo nos estamos preguntando
+
+687
+01:14:48.000 --> 01:14:55.979
+hardcore.ai.30x. cs: sobre el human in The Loop, donde entra el humano para poder a hacer a contraball
+
+688
+01:14:57.180 --> 01:15:00.130
+hardcore.ai.30x. cs: responsable por por el resultado.
+
+689
+01:15:00.550 --> 01:15:05.840
+hardcore.ai.30x. cs: Y lo que mi sugerencia, en tu caso Óscar, es
+
+690
+01:15:06.980 --> 01:15:11.020
+hardcore.ai.30x. cs: tú? Estás diseñando una gente que te hace que te entrega un resultado.
+
+691
+01:15:11.630 --> 01:15:22.069
+hardcore.ai.30x. cs: Entonces aquí es que yo quiero que entre un humano para ver que eso está bien. Y entonces ya entregar. ¿cierto? Mi sugerencia es facilítale la vida a ese humano, incluso
+
+692
+01:15:22.600 --> 01:15:26.599
+hardcore.ai.30x. cs: como le facilita la vida. Ese humano construye otro agente
+
+693
+01:15:27.640 --> 01:15:31.189
+hardcore.ai.30x. cs: para que haga las validaciones que normalmente este humano hace
+
+694
+01:15:31.560 --> 01:15:34.560
+hardcore.ai.30x. cs: para verificar que el resultado es correcto.
+
+695
+01:15:36.900 --> 01:15:43.429
+hardcore.ai.30x. cs: Y entonces al humano le van a llegar tanto el resultado como
+
+696
+01:15:43.680 --> 01:15:47.700
+hardcore.ai.30x. cs: las la auditoría del otro agente, un agente auditor
+
+697
+01:15:48.330 --> 01:16:05.340
+hardcore.ai.30x. cs: que se encargó de hacer la validación y de encontrar hallazgos. Posiblemente ya llegaron hallazgos y déjale al humano que verifique esos hallazgos. Mi recomendación no es que la gente que audita encuentra hallazgos va y le pide a la gente que los corrija. Y una vez los corrija no va.
+
+698
+01:16:05.970 --> 01:16:08.710
+hardcore.ai.30x. cs: no déjale eso al humano.
+
+699
+01:16:11.800 --> 01:16:15.989
+Oscar R: Sí, sí. Mi idea era preguntar más por ese lado.
+
+700
+01:16:16.730 --> 01:16:20.200
+Oscar R: la intervención humana en esas decisiones de ese tipo
+
+701
+01:16:21.340 --> 01:16:27.680
+Oscar R: okay, o sea, un apoyo, un un agente de apoyo parece humano para que audite lo que hicieron los otros.
+
+702
+01:16:27.860 --> 01:16:28.540
+hardcore.ai.30x. cs: Claro.
+
+703
+01:16:28.540 --> 01:16:30.540
+Oscar R: Y que él tome su decisión al final.
+
+704
+01:16:31.270 --> 01:16:31.830
+hardcore.ai.30x. cs: Exacto.
+
+705
+01:16:31.830 --> 01:16:33.619
+Oscar R: Okay. Vale, Gracias.
+
+706
+01:16:34.770 --> 01:16:35.560
+hardcore.ai.30x. cs: Listo.
+
+707
+01:16:38.030 --> 01:16:39.200
+hardcore.ai.30x. cs: Muy bien.
+
+708
+01:16:42.550 --> 01:16:43.770
+hardcore.ai.30x. cs: Creo que estamos.
+
+709
+01:16:45.840 --> 01:16:46.900
+hardcore.ai.30x. cs: Perfecto.
+
+710
+01:16:47.380 --> 01:16:54.429
+hardcore.ai.30x. cs: Bueno, pues. Excelente, Muy chévere Estuvo chévere. Me gustan así las las sesiones como
+
+711
+01:16:54.550 --> 01:17:02.330
+hardcore.ai.30x. cs: conversaditas con dudas que las vamos resolviendo por allí y
+
+712
+01:17:02.650 --> 01:17:06.590
+hardcore.ai.30x. cs: cómo les pareció deme el feedback. Así, de una vez a ver, cuéntenme
+
+713
+01:17:08.260 --> 01:17:11.639
+hardcore.ai.30x. cs: si les les pareció satisfactoria la sesión
+
+714
+01:17:11.910 --> 01:17:19.359
+hardcore.ai.30x. cs: ven que de pronto algo deberíamos ajustar un poquito ten en cuenta que esto no es una clase. No es una sesión de tutoría.
+
+715
+01:17:20.010 --> 01:17:35.070
+Sebastian Jaramillo: Sí, no, Pues tomo la palabra. Muchas gracias. Me sirvió mucho porque mientras los estaba escuchando, fui mejorando mucho el Producvition Board. Entonces me me pareció muy interesante. Todo el feedback de todos.
+
+716
+01:17:36.760 --> 01:17:39.129
+hardcore.ai.30x. cs: Qué? Bueno, super sostén.
+
+717
+01:17:39.370 --> 01:17:52.160
+Diego Gomez: Sí, Muchas gracias. Dani Lo bueno de poder no tener respuesta a las preguntas específicas que 1 tiene, pues digamos que tema de personalización al grupo y y al curso, que es valioso, pues no es algo masivo, pregrabado, sino que también 1
+
+718
+01:17:52.260 --> 01:17:55.710
+Diego Gomez: puntualmente detecta eso y aprende también de lo de los.
+
+719
+01:17:56.660 --> 01:17:57.930
+hardcore.ai.30x. cs: Sí, eso es buenísimo
+
+720
+01:17:58.330 --> 01:18:05.259
+hardcore.ai.30x. cs: y se van a dar cuenta a partir de la siguiente sesión, cuando hagamos los breakut Rooms
+
+721
+01:18:06.090 --> 01:18:09.449
+hardcore.ai.30x. cs: que ustedes van a hablar entre ustedes y presentarse las tareas a
+
+722
+01:18:09.660 --> 01:18:11.339
+hardcore.ai.30x. cs: esta tarea que ustedes están haciendo
+
+723
+01:18:11.470 --> 01:18:14.640
+hardcore.ai.30x. cs: mañana se la van a presentar a a otra persona
+
+724
+01:18:15.430 --> 01:18:17.449
+hardcore.ai.30x. cs: y se van a dar feedback mutuamente.
+
+725
+01:18:18.080 --> 01:18:20.450
+hardcore.ai.30x. cs: Y va a ser muy chévere. Les va a encantar.
+
+726
+01:18:22.570 --> 01:18:25.240
+hardcore.ai.30x. cs: Óscar Fabián.
+
+727
+01:18:26.140 --> 01:18:27.699
+fabian heredia: Mira, mira, te.
+
+728
+01:18:27.700 --> 01:18:28.380
+hardcore.ai.30x. cs: En Perú.
+
+729
+01:18:28.620 --> 01:18:30.020
+fabian heredia: válido. Adelante, Óscar.
+
+730
+01:18:31.950 --> 01:18:35.359
+Oscar R: No, no, No dale que esa la dejé levantada.
+
+731
+01:18:35.360 --> 01:18:35.930
+fabian heredia: Digamos.
+
+732
+01:18:35.930 --> 01:18:36.900
+Oscar R: El anterior.
+
+733
+01:18:36.900 --> 01:18:39.930
+fabian heredia: Vale, bien. Mira Dani Chévere. Chévere la cosa, pero
+
+734
+01:18:40.330 --> 01:18:45.319
+fabian heredia: pero fíjate que en el desarrollo de de esta parte que es tan importante que es la idea.
+
+735
+01:18:45.760 --> 01:18:46.900
+fabian heredia: Y
+
+736
+01:18:47.530 --> 01:18:54.910
+fabian heredia: pues fue madre 1 a medida que va construyendo, va interactuando con la guía hace un rato, lo decían que 1 no quería.
+
+737
+01:18:55.300 --> 01:19:04.989
+fabian heredia: Como si tú no se sentía como haciendo trampa al pedirle a la vida. Y Y lo que tenemos ahora es una cosa mucho más rápida, con superpoderes
+
+738
+01:19:05.180 --> 01:19:10.760
+fabian heredia: que me puede ayudar a tener 8 brazos más para para poder hacer las cosas más rápido.
+
+739
+01:19:10.910 --> 01:19:14.689
+fabian heredia: Pero sucede una cosa con el tema de la ideación. Y es que
+
+740
+01:19:14.990 --> 01:19:26.059
+fabian heredia: la ideación casi que es como escribir poemas. Esa vaina no 1 no la saca. Uno no saca el mejor poema a la primera, sino esa cosa. Hay que ir cogiendo callo. Y 1 va mirando
+
+741
+01:19:26.280 --> 01:19:44.930
+fabian heredia: ahorita mientras íbamos trabajando en la clase, Hice el ejercicio que tú me dijiste que le pidiera que te yo terminé mi tarea, o sea, no la hice conjunta. La terminé solo y le dije revísamela. Y aparte de eso, dile hazme unas recomendaciones de 3 expertos. Los 3 expertos fueron
+
+742
+01:19:45.020 --> 01:19:51.510
+fabian heredia: una persona en negocios, una persona en C, D, R. M. Y una persona en arquitectura de software.
+
+743
+01:19:52.350 --> 01:19:55.000
+fabian heredia: Y yo dije mierda, pues tienen toda la razón.
+
+744
+01:19:55.570 --> 01:19:59.649
+fabian heredia: ¿y ahora qué hago? Porque todo lo que dijeron es cierto.
+
+745
+01:19:59.650 --> 01:20:00.199
+hardcore.ai.30x. cs: Ajá por.
+
+746
+01:20:00.200 --> 01:20:11.110
+fabian heredia: Que no se estaba escribiendo ahí. Tal vez porque en los ítems de la ideación no estaban, pero sí Las cosas que plantearon son necesarias para poder tener un alcance del producto.
+
+747
+01:20:11.270 --> 01:20:19.989
+fabian heredia: Y hubo una cosa en particular que me que me llamó la atención. Hay 1 de los ítems. Creo que es el ítem 8, y es el tema de la participación de la vida.
+
+748
+01:20:20.680 --> 01:20:21.030
+hardcore.ai.30x. cs: Y.
+
+749
+01:20:21.030 --> 01:20:26.259
+fabian heredia: Yo le coloqué que yo no necesitaba que hubiera ella, no porque no la necesite para el desarrollo.
+
+750
+01:20:26.740 --> 01:20:29.089
+fabian heredia: porque no la veo para el producto.
+
+751
+01:20:29.530 --> 01:20:43.819
+fabian heredia: ¿sí? O sea, no quiero una gente que me resuelva, porque eso ya es muy evolucionado y y tal vez las personas, cuando empiezan a trabajar en un producto, necesitan hacer un es una una cosa que es la apropiación antes de subirlos a un Ferrari.
+
+752
+01:20:44.630 --> 01:21:01.040
+fabian heredia: entonces yo le coloqué en el formulario. No tiene día claro. Cuando me lo revaloraron los expertos. Me dice, pues es que usted está en un curso de día y aparte, si usted le va a ir a vender al CEO de la compañía y no le pone la I A, pues yo veo que esa cosa tiene como poquito valor.
+
+753
+01:21:01.800 --> 01:21:09.730
+fabian heredia: Y yo pues sí, pero yo creo que para las 4 semanas que tenemos meterle una gente que le hable acerca de los costos.
+
+754
+01:21:10.020 --> 01:21:14.610
+fabian heredia: No, yo creo que por ahora necesita tal vez visualizaciones.
+
+755
+01:21:15.130 --> 01:21:21.970
+fabian heredia: una visualización que le que le diga cómo es la E U del de lo en donde está invirtiendo la plata.
+
+756
+01:21:21.970 --> 01:21:22.530
+hardcore.ai.30x. cs: Ajá.
+
+757
+01:21:23.020 --> 01:21:35.920
+fabian heredia: Pero eso también tiene eso. Es toda una discusión, ¿sí? ¿sí? O si no, porque vos me haces tú en una en una reunión que tuvimos en globen hace unos 6 meses, tú me dices para qué quieres la gráfica? Pues que el chat le diga el número
+
+758
+01:21:36.070 --> 01:21:39.890
+fabian heredia: y y y tal vez
+
+759
+01:21:40.350 --> 01:21:45.640
+fabian heredia: digamos que en ese proceso de apropiación que yo veo, yo creo que toca ir como enfocando el
+
+760
+01:21:45.860 --> 01:21:57.100
+fabian heredia: el producto. Y si puede ser. En estas 4 semanas no veo la integración con un chat, pero sí posterior puede ser 1 de los módulos que tú dices que 1 desarrolla después, pero yo no lo contemplé
+
+761
+01:21:57.220 --> 01:22:04.500
+fabian heredia: como parte importante del desarrollo de 4 semanas, pero sí lo puse como de lo que no se iba a lograr. Y si se esperaba para después.
+
+762
+01:22:04.730 --> 01:22:07.619
+fabian heredia: entonces fíjate que en el tema de mediación.
+
+763
+01:22:07.720 --> 01:22:17.109
+fabian heredia: pues hermano. Es como un poeta, toca escribir y escribir poemas con la guía para ver si para irlos mejorando y y cada vez como cogerle más el tiro.
+
+764
+01:22:17.390 --> 01:22:26.700
+fabian heredia: Tal vez si tú escribes ahorita, yo te cuento cuál es mi problema, pues tú lo vas a sacar mucho más rápido que lo que yo, o sea, yo. Tal vez necesitaré más interacción
+
+765
+01:22:27.190 --> 01:22:29.819
+fabian heredia: para poder afinar mucho mejor la idea.
+
+766
+01:22:32.020 --> 01:22:32.760
+hardcore.ai.30x. cs: Okay.
+
+767
+01:22:33.300 --> 01:22:38.589
+hardcore.ai.30x. cs: Bueno, yo te puedo hacer una recomendación.
+
+768
+01:22:38.890 --> 01:22:44.290
+hardcore.ai.30x. cs: Es la decisión de la interfaz, porque estás tú estás hablando de la de la interfaz de usuario.
+
+769
+01:22:45.210 --> 01:22:45.910
+fabian heredia: Sí.
+
+770
+01:22:45.910 --> 01:22:50.849
+hardcore.ai.30x. cs: La decisión de la interfaz. ¿de qué depende? No de que te guste una cosa o la otra
+
+771
+01:22:51.850 --> 01:22:58.129
+hardcore.ai.30x. cs: depende del efecto que vaya a tener en el usuario punto. Nada más.
+
+772
+01:22:59.670 --> 01:23:02.420
+hardcore.ai.30x. cs: o sea, tú tienes que en este momento que estar seguro
+
+773
+01:23:02.550 --> 01:23:05.380
+hardcore.ai.30x. cs: de que ese usuario que va a
+
+774
+01:23:06.440 --> 01:23:10.779
+hardcore.ai.30x. cs: a amar el sistema que tú vas a construir porque le va a arreglar la vida.
+
+775
+01:23:13.180 --> 01:23:17.299
+hardcore.ai.30x. cs: Le encante la interfaz visual que tú le vas a crear.
+
+776
+01:23:17.460 --> 01:23:22.280
+hardcore.ai.30x. cs: o más bien le encante la interfaz de chat que tú le vas a crear.
+
+777
+01:23:24.520 --> 01:23:25.900
+hardcore.ai.30x. cs: Así que
+
+778
+01:23:26.440 --> 01:23:32.740
+hardcore.ai.30x. cs: allí ya no salimos nosotros de la I A, porque ya no es lo que dice la I A ni el experto ficticio de la I A.
+
+779
+01:23:33.090 --> 01:23:43.450
+hardcore.ai.30x. cs: Por eso la una recomendación esencial que yo les hacía es: ustedes deben tener acceso al usuario o al cliente para que validen
+
+780
+01:23:43.580 --> 01:23:54.529
+hardcore.ai.30x. cs: que el el la lo que están diseñando efectivamente le va a resolver el problema, O sea, va a lograr el Job: to Be Don, Mañana vamos a hablar del Job: to Be Don.
+
+781
+01:23:54.950 --> 01:23:56.729
+hardcore.ai.30x. cs: Porque si no están perdiendo el tiempo.
+
+782
+01:23:57.320 --> 01:24:06.359
+hardcore.ai.30x. cs: se están armando ideas en la cabeza que realmente no no van a tener ningún impacto en el usuario. Y todo lo que van a hacer ustedes ahorita es para que tenga impacto
+
+783
+01:24:06.640 --> 01:24:10.090
+hardcore.ai.30x. cs: si no, no listo. Esa es mi recomendación, pues
+
+784
+01:24:13.630 --> 01:24:15.160
+hardcore.ai.30x. cs: y.
+
+785
+01:24:15.440 --> 01:24:16.510
+fabian heredia: Ok, Gracias.
+
+786
+01:24:17.170 --> 01:24:19.550
+hardcore.ai.30x. cs: Bien Sandra.
+
+787
+01:24:21.190 --> 01:24:30.299
+Sanda Guaical Serrano: Buenas noches a todos, Ya yo sí soy de la vieja escuela revilleja escuela, es decir, que programan cola.
+
+788
+01:24:30.410 --> 01:24:33.189
+Sanda Guaical Serrano: El sistema está diseñado en cool.
+
+789
+01:24:33.540 --> 01:24:34.260
+hardcore.ai.30x. cs: Okay.
+
+790
+01:24:34.410 --> 01:24:42.190
+Sanda Guaical Serrano: Ese programa. Yo ahorita. No hay soporte courts. Son muy pocos realmente los programadores. Entonces la idea es pasar el sistema
+
+791
+01:24:42.530 --> 01:24:50.439
+Sanda Guaical Serrano: a un sistema más moderno, tenga soporte y tenga todos los
+
+792
+01:24:51.170 --> 01:24:56.060
+Sanda Guaical Serrano: todos los soportes técnicos, también, para que no se vare a futuro.
+
+793
+01:24:56.670 --> 01:25:05.140
+Sanda Guaical Serrano: Ese sistema es el sistema post, la idea, el proyecto que en teoría voy a presentar es como ese
+
+794
+01:25:06.030 --> 01:25:13.200
+Sanda Guaical Serrano: prototipo de post, digamos que se va a hacer. Se tiene tiendas en varias en varias partes. Son muchas.
+
+795
+01:25:13.430 --> 01:25:19.689
+Sanda Guaical Serrano: Entonces la idea es dejarlo como en un país donde no tenga muchas tiendas donde
+
+796
+01:25:19.880 --> 01:25:26.480
+Sanda Guaical Serrano: empecemos a a a migrar ese ese ese ese sistema.
+
+797
+01:25:26.820 --> 01:25:40.259
+Sanda Guaical Serrano: Con todo lo que la guía me puede estar recomendando. Yo le envié un poco de preguntas. Ella me respondió. Yo he estado trabajando con con club
+
+798
+01:25:41.120 --> 01:25:55.370
+Sanda Guaical Serrano: y me da unas recomendaciones inclusive, le dije lo que me estabas diciendo: ahorita lo que nos estabas diciendo, ahorita que dijéramos que con base en el documento que teníamos que por favor lo tratara de armar, ya lo está armando. Me da la complejidad, bueno.
+
+799
+01:25:55.470 --> 01:25:58.440
+Sanda Guaical Serrano: que obviamente es un riesgo alto
+
+800
+01:25:59.060 --> 01:26:18.649
+Sanda Guaical Serrano: por tu sistema central. Y luego, en fin, me dice la La idea es empezar con esa migración, y creo creería. Yo no sé. Por eso pregunto si es, digamos, como el el el comienzo para empezar con esa migración, aprovechar este curso.
+
+801
+01:26:22.480 --> 01:26:25.320
+hardcore.ai.30x. cs: Mhm: Veamos.
+
+802
+01:26:30.960 --> 01:26:32.280
+hardcore.ai.30x. cs: Estoy pensando.
+
+803
+01:26:35.180 --> 01:26:36.120
+Sanda Guaical Serrano: Procesando.
+
+804
+01:26:37.660 --> 01:26:44.050
+hardcore.ai.30x. cs: Sí. Estoy quemando tokens o.
+
+805
+01:26:44.050 --> 01:26:45.120
+Sanda Guaical Serrano: Los límites.
+
+806
+01:26:46.140 --> 01:26:48.460
+hardcore.ai.30x. cs: Encuentro
+
+807
+01:26:50.700 --> 01:26:58.139
+hardcore.ai.30x. cs: es un balance, Sabes, es que no. La respuesta no es fácil, porque se trata de un proyecto en donde hay que hacer muchas pruebas.
+
+808
+01:26:58.980 --> 01:27:08.330
+hardcore.ai.30x. cs: muchos pilotos de componentes. Yo montaría, o sea, o sea.
+
+809
+01:27:10.410 --> 01:27:29.619
+hardcore.ai.30x. cs: por ejemplo, desde desde capturar tramas desde capturar tramas entre el Post y el servidor central, y correlacionar todas las tramas con los blogs de transacciones para que entienda cómo se comunican los sistemas. ¿cómo conectar eso con la especificación del código
+
+810
+01:27:30.180 --> 01:27:42.089
+hardcore.ai.30x. cs: para que haga lo que nosotros llamábamos, ya que dices de la vieja escuela, la prueba de escritorio que, efectivamente, como voy siguiendo el código, me va generando estos resultados en logs. Y como eso se está transportando, o sea.
+
+811
+01:27:42.390 --> 01:27:50.010
+hardcore.ai.30x. cs: es que es es que ese es ese tipo de migraciones. Tiene sus complejidades, no para
+
+812
+01:27:50.310 --> 01:27:55.549
+hardcore.ai.30x. cs: una tiene complejidades para llegar a un punto en el que 1 diga así Así es que es
+
+813
+01:27:55.850 --> 01:28:00.359
+hardcore.ai.30x. cs: ya Ya le cogí. Así es que es porque cuando 1 ya llega a ese punto.
+
+814
+01:28:00.600 --> 01:28:06.020
+hardcore.ai.30x. cs: Ahí es cuando dice: perfecto. Ahora, sí, necesito que sean agentes los que me hagan la tarea, los que hagan la vuelta.
+
+815
+01:28:07.270 --> 01:28:09.040
+hardcore.ai.30x. cs: Pero hay que llegar a ese punto.
+
+816
+01:28:09.540 --> 01:28:13.999
+hardcore.ai.30x. cs: O sea, tú tienes que validar un proceso que es capaz
+
+817
+01:28:14.320 --> 01:28:22.960
+hardcore.ai.30x. cs: de hacer la traducción del comportamiento del software. No estoy hablando de traducción código. No estoy hablando de de vige Bure.
+
+818
+01:28:23.980 --> 01:28:27.090
+hardcore.ai.30x. cs: Entonces, ahí está el esfuerzo grande en tu caso.
+
+819
+01:28:27.620 --> 01:28:34.010
+hardcore.ai.30x. cs: Mhm: Una vez que llegas allí ahí, Sí, Ya puedes diseñar un
+
+820
+01:28:34.160 --> 01:28:41.359
+hardcore.ai.30x. cs: un equipo de agentes que te hagan toda la vuelta y todas las validaciones, restricciones para pruebas.
+
+821
+01:28:41.490 --> 01:28:47.999
+hardcore.ai.30x. cs: para asegurar que cada fase, cada componente que emigres está resultando bien.
+
+822
+01:28:48.100 --> 01:28:50.250
+hardcore.ai.30x. cs: pero yo veo esas 2 etapas.
+
+823
+01:28:50.380 --> 01:28:55.060
+hardcore.ai.30x. cs: En la primera etapa, igual te vas a ayudar muchísimo de agentes.
+
+824
+01:28:55.210 --> 01:28:58.579
+hardcore.ai.30x. cs: pero no es un proceso de desarrollo de software, sabes.
+
+825
+01:28:58.960 --> 01:29:04.899
+hardcore.ai.30x. cs: es un proceso más de un montón de pilotos. Diseñar planes de pruebas
+
+826
+01:29:05.350 --> 01:29:11.549
+hardcore.ai.30x. cs: para ver ir verificando con cómo cuál es el proceso correcto. Si me hago entender.
+
+827
+01:29:12.380 --> 01:29:12.950
+Sanda Guaical Serrano: Mhm.
+
+828
+01:29:14.240 --> 01:29:16.790
+hardcore.ai.30x. cs: Eso es lo que yo te podría decir.
+
+829
+01:29:19.090 --> 01:29:21.000
+hardcore.ai.30x. cs: No sé en qué etapa. Estés.
+
+830
+01:29:21.680 --> 01:29:26.990
+hardcore.ai.30x. cs: pero si ya has validado, si lo podrías usar si no has validado, No, no creería que.
+
+831
+01:29:26.990 --> 01:29:31.230
+Sanda Guaical Serrano: Sí ya lo ya lo estaba validando, inclusive ya estaba
+
+832
+01:29:31.350 --> 01:29:37.299
+Sanda Guaical Serrano: diciéndole a club que con qué sistema operativo base de datos
+
+833
+01:29:37.480 --> 01:29:43.379
+Sanda Guaical Serrano: más o menos como modular ese post para que di salga por fases.
+
+834
+01:29:43.690 --> 01:29:48.209
+Sanda Guaical Serrano: Ese más o menos es con lo que estaba empezando
+
+835
+01:29:49.460 --> 01:29:58.810
+Sanda Guaical Serrano: cómo modularlo. De modo que me sal, o sea, tener en cuenta el tema: precios, promociones, clientes.
+
+836
+01:29:59.110 --> 01:30:05.340
+Sanda Guaical Serrano: Toda esta partecita que digamos que se puede modular y a a trabajar.
+
+837
+01:30:06.010 --> 01:30:12.120
+hardcore.ai.30x. cs: Ok, últimos 2 comentarios sobre eso es que me parece muy impactante tu proyecto, igual lo que estás haciendo.
+
+838
+01:30:12.290 --> 01:30:24.859
+hardcore.ai.30x. cs: En primer comentario, recomendación pon a Claude Codopus: 4, 7, a crear especificaciones del código en cover.
+
+839
+01:30:25.300 --> 01:30:27.070
+hardcore.ai.30x. cs: Sí, lo hiciste. Me imagino, sí.
+
+840
+01:30:27.780 --> 01:30:29.180
+Sanda Guaical Serrano: Sí o.
+
+841
+01:30:29.180 --> 01:30:32.530
+hardcore.ai.30x. cs: El pulpo base y construye las especificaciones.
+
+842
+01:30:33.180 --> 01:30:34.070
+hardcore.ai.30x. cs: Sí.
+
+843
+01:30:35.000 --> 01:30:40.869
+Sanda Guaical Serrano: Sí, digamos que yo le yo le yo le plantee unas especificaciones. ¿cómo debe funcionar.
+
+844
+01:30:40.970 --> 01:30:43.730
+Sanda Guaical Serrano: qué co qué condiciones debe tener más o.
+
+845
+01:30:43.730 --> 01:30:57.080
+hardcore.ai.30x. cs: Menos, no, no, no, no, no, No déjalo a él que lo haga, Simplemente déjalo, que analice el codebase y le dices, genera me las especificaciones, pero no solamente eso le dices, generame
+
+846
+01:30:58.430 --> 01:31:04.220
+hardcore.ai.30x. cs: diagramas de arquitectura. Hace 4 diséñame.
+
+847
+01:31:04.480 --> 01:31:07.739
+hardcore.ai.30x. cs: genérame diagramas de secuencia de mensajes
+
+848
+01:31:10.590 --> 01:31:16.270
+hardcore.ai.30x. cs: Y bueno, otros artefactos que tú de pronto necesitas. Pero al menos esos.
+
+849
+01:31:17.070 --> 01:31:17.600
+Sanda Guaical Serrano: Okay.
+
+850
+01:31:17.920 --> 01:31:20.530
+Sanda Guaical Serrano: ¿qué ya te entiendo?
+
+851
+01:31:20.530 --> 01:31:26.009
+hardcore.ai.30x. cs: Sí, me entiendes, Entonces, tú allí. Lo que vas a hacer es describir el comportamiento del software
+
+852
+01:31:26.780 --> 01:31:30.280
+hardcore.ai.30x. cs: y el y el trabajo pesado, el trabajo sucio, se lo pones a la gente.
+
+853
+01:31:30.750 --> 01:31:31.200
+Sanda Guaical Serrano: Okay.
+
+854
+01:31:31.200 --> 01:31:42.800
+hardcore.ai.30x. cs: Porque básicamente lo que te va a crear es entre comillas, el pseudocódigo documentado sí que es la base.
+
+855
+01:31:43.000 --> 01:31:58.029
+hardcore.ai.30x. cs: una base súper importante de lo que va a venir después, porque tú ahora vas a poder decir, quiero que este componente que ya le hicimos eso y está bien, Ya lo verifique y todo está perfecto implementarlo en Java. No sé lo que tú quieras
+
+856
+01:31:58.130 --> 01:32:02.549
+hardcore.ai.30x. cs: y mantén las interfaces, mantén las interfaces perfectas.
+
+857
+01:32:03.210 --> 01:32:12.130
+hardcore.ai.30x. cs: tal cual, o sea, vas a cambiar la caja negra manteniendo las mismas interfaces. Simular todo el comportamiento, ya
+
+858
+01:32:12.610 --> 01:32:17.970
+hardcore.ai.30x. cs: y prueba. Y eso, y y nos cuentas después listo, el pescado.
+
+859
+01:32:17.970 --> 01:32:36.039
+Jose Alanya: Dani. Con respecto a esa pregunta, a mí me pasó el año pasado en una un cliente. Quería migrar su aplicación que estaba en A S. P. Con Internet. Information del del 2 002, creo, Todo su código estaba en a S. P.
+
+860
+01:32:37.210 --> 01:32:52.969
+Jose Alanya: Yo agarré Opus y me acuerdo, y hice lo que tú me dijiste: qué te ha dicho Yo lo hice que haga la especificación. Yo no la especifiqué. Yo entré y analizan el Código ama la desertificación de la arquitectura, diseño. Todos los Sm: d los generé
+
+861
+01:32:53.220 --> 01:32:57.719
+Jose Alanya: y lo pasé a a este a Riad.
+
+862
+01:32:58.630 --> 01:33:14.060
+Jose Alanya: Lo comencé a la primera pantalla y lo miró bien, y lo comenzó a mirar. No hice. No me metí a leerme el código, entender, o sea, ver todas las las interconexiones. Nada comencé a sacar la información como
+
+863
+01:33:14.450 --> 01:33:17.249
+Jose Alanya: y entender, obviamente, la definición de alguien.
+
+864
+01:33:17.250 --> 01:33:19.639
+hardcore.ai.30x. cs: Las pasaste de que ¿a qué ¿De qué? A qué.
+
+865
+01:33:19.640 --> 01:33:21.579
+Jose Alanya: De A. S P.
+
+866
+01:33:21.710 --> 01:33:32.720
+Jose Alanya: Antigua, lo que estaba con base de datos en S. Q. L. Lo pasamos a a este a arriar como un odiví,
+
+867
+01:33:33.130 --> 01:33:34.020
+Jose Alanya: pero.
+
+868
+01:33:34.020 --> 01:33:49.190
+hardcore.ai.30x. cs: Caso es más fácil es que A. S P: ¿Hay más código en Internet a S P. Que código cobol. Así es. Entonces 1 no puede confiar tanto en la capacidad del modelo para entender cobol como la como confía para entender a S. P. Por ejemplo.
+
+869
+01:33:49.600 --> 01:34:03.879
+Jose Alanya: Claro. Lo que lo que claro exacto, lo que yo hice fue más que todo. Como no sabía mucho de lo que esa fuente, ese código, como estaba creado, al menos entre, por esa parte de noticias, no mejor que me la haga la gente que la analice
+
+870
+01:34:03.880 --> 01:34:15.839
+Jose Alanya: y que él me especifique. Me saque la especificación. Yo lo especifiqué. Yo quiero que él me dé la especificación tal y como está desarrollada ahí porque es arquitectura, diseño, todo. Hay una una serie de conexiones, ¿verdad? Y funcionó.
+
+871
+01:34:16.060 --> 01:34:26.440
+Jose Alanya: No, No, No he visto nada con cobol, pero sí por ahí. Vi un artículo de hace un metro que el tropel liberó una un playbook sobre cómo migrar cobol o como están haciendo.
+
+872
+01:34:26.810 --> 01:34:35.019
+Jose Alanya: cayó sobre la bolsa, ya. Pero por ahí, por el Atrope, tiene por ahí un artículo o en el blog.
+
+873
+01:34:35.210 --> 01:34:40.520
+hardcore.ai.30x. cs: Eso. Ese era el segundo comentario que que iba a hacer en
+
+874
+01:34:42.520 --> 01:34:47.749
+hardcore.ai.30x. cs: la sobre la confianza en Cloud code para migrar de color.
+
+875
+01:34:49.180 --> 01:35:01.610
+hardcore.ai.30x. cs: El 23 de febrero, 2 días antes de eso, Andropic anunció el Claude Security.
+
+876
+01:35:02.970 --> 01:35:13.440
+hardcore.ai.30x. cs: ¿Por qué la y y y cuando Y cuando comenzaron a trabajar con esos, le estaban haciendo análisis de vulnerabilidades y análisis de código estático. Y tales a software, cobol
+
+877
+01:35:14.490 --> 01:35:17.530
+hardcore.ai.30x. cs: sí a software. Como él, no sé en dónde.
+
+878
+01:35:18.010 --> 01:35:26.649
+hardcore.ai.30x. cs: El hecho es que Claude Code Security no solamente identificó las vulnerabilidades.
+
+879
+01:35:27.420 --> 01:35:32.629
+hardcore.ai.30x. cs: sino que refactorizó el código nuevo en un nuevo lenguaje.
+
+880
+01:35:33.650 --> 01:35:38.820
+hardcore.ai.30x. cs: Y cuando Wall Street se dio cuenta de esa vaina, saben qué pasó?
+
+881
+01:35:39.480 --> 01:35:45.010
+hardcore.ai.30x. cs: I, B, M Bajó, creo que 11 por 100
+
+882
+01:35:46.000 --> 01:35:51.249
+hardcore.ai.30x. cs: el precio de la acción desde 1 968 I B, M. I no había bajado tanto.
+
+883
+01:35:52.120 --> 01:35:59.529
+hardcore.ai.30x. cs: ¿por qué? Porque es que los contratos gigantescos de I B, M son de mantenimiento de cobol en bancos y en
+
+884
+01:36:00.230 --> 01:36:04.590
+hardcore.ai.30x. cs: y en gobiernos, especialmente entonces.
+
+885
+01:36:05.850 --> 01:36:06.309
+Sanda Guaical Serrano: Estoy en.
+
+886
+01:36:06.310 --> 01:36:06.750
+hardcore.ai.30x. cs: Sí, Sí.
+
+887
+01:36:06.750 --> 01:36:13.660
+Sanda Guaical Serrano: Ese es la guía para que me revise 1 que otro proceso en Covid que
+
+888
+01:36:13.810 --> 01:36:18.230
+Sanda Guaical Serrano: no me dan alcance, entonces lo revisa y no ha fallado.
+
+889
+01:36:18.750 --> 01:36:21.559
+hardcore.ai.30x. cs: Sí, Sí, Sí, está. Está bien. Chévere.
+
+890
+01:36:21.980 --> 01:36:24.500
+hardcore.ai.30x. cs: Bueno, ese era el otro, y y Óscar.
+
+891
+01:36:26.650 --> 01:36:31.020
+Oscar R: No. Mi comentario era que si estas sesiones o estas tutorías
+
+892
+01:36:31.390 --> 01:36:41.880
+Oscar R: son muy importantes en estas primeras fases, porque ahora, con con este tema de las ideas y los agentes trae más relevancia: la definición de especificación y la documentación inicial.
+
+893
+01:36:42.600 --> 01:36:51.380
+Oscar R: Antes, algunos proyectos de software carecían de especificaciones ambiguas, documentación faltante
+
+894
+01:36:51.880 --> 01:36:54.700
+Oscar R: y se traducía en en en
+
+895
+01:36:55.000 --> 01:37:05.799
+Oscar R: en desarrollos que toman más tiempo, emplazamientos porque se tiene que ren hacer reingeniería para definir otra vez las explicaciones, porque quedó mal especificado.
+
+896
+01:37:06.130 --> 01:37:06.940
+Oscar R: Entonces
+
+897
+01:37:07.790 --> 01:37:16.030
+Oscar R: creo que la clave de que Youtube tenga en esta en este momento con agentes y guías. Un buen producto es
+
+898
+01:37:16.390 --> 01:37:22.529
+Oscar R: todas estas primeras fases de especificación, documentación y clarificación. El Scope, el alcance.
+
+899
+01:37:23.080 --> 01:37:27.500
+Oscar R: Que quede bien claro para que la vida no vaya a ser cosas
+
+900
+01:37:28.130 --> 01:37:34.459
+Oscar R: que después generen, reingeniería como pasaba en los proyectos antiguos. O bueno, pasan en proyectos.
+
+901
+01:37:35.080 --> 01:37:41.350
+Oscar R: Actualmente son porque dicen, 6 meses y 5 años haciendo un desarrollo.
+
+902
+01:37:42.240 --> 01:37:51.259
+Oscar R: entonces trae más a colación ahora o relevancia en definir bien estas especificaciones para que la que la gente
+
+903
+01:37:51.500 --> 01:38:02.860
+Oscar R: puede hacer cosas más aterrizadas a eso, pues construir mejores productos, pues entonces.
+
+904
+01:38:04.260 --> 01:38:15.400
+hardcore.ai.30x. cs: Ese es un tema bien interesante. No sé si ustedes conocen. R u P. La metodología Rup: ¿Quién es aquí? Levanten la mano
+
+905
+01:38:15.550 --> 01:38:16.030
+hardcore.ai.30x. cs: de serio.
+
+906
+01:38:16.030 --> 01:38:21.190
+Oscar R: La he escuchado, pero ya sí la he aplicado en el pasado, pero ya no.
+
+907
+01:38:22.380 --> 01:38:29.180
+hardcore.ai.30x. cs: Claro. Miren que suele compartir pantalla a ver.
+
+908
+01:38:29.560 --> 01:38:35.509
+hardcore.ai.30x. cs: Acá Estoy diciendo diagrama de esfuerzo de Rugb.
+
+909
+01:38:35.900 --> 01:38:45.680
+hardcore.ai.30x. cs: Este, digamos, mire, miren esto. Si alcanzan a darse cuenta, ahí es mejor.
+
+910
+01:38:46.260 --> 01:38:50.139
+Oscar R: Y ya me acuerdo de esa gratificación clásica.
+
+911
+01:38:50.630 --> 01:38:58.320
+hardcore.ai.30x. cs: La clásica, ¿no? Entonces se encuentran donde está La mayor cantidad de esfuerzo para el esfuerzo
+
+912
+01:38:59.760 --> 01:39:14.729
+hardcore.ai.30x. cs: está en la fase de construcción concentrado la mayor parte del esfuerzo, pero desde ya desde ese momento, ellos iban mucho a meterle fuerza en inserción, pero en la práctica. En la práctica.
+
+913
+01:39:14.890 --> 01:39:30.110
+hardcore.ai.30x. cs: esto aquí, el esfuerzo es era muy, es, es mucho más bajo, venía siendo mucho más bajo, o sea, en últimas. El promedio de todo esto. En la vida real, venía siendo una campana bajo acá subo aquí subo subo y luego bajo
+
+914
+01:39:31.160 --> 01:39:36.769
+hardcore.ai.30x. cs: porque no invierto tanto cuando construyo especificaciones, o más bien los requerimientos
+
+915
+01:39:36.930 --> 01:39:45.489
+hardcore.ai.30x. cs: y y al final, en pruebas y entregan tampoco invierto tanto la mayor cantidad de esfuerzo, la meto en la construcción, si venimos.
+
+916
+01:39:45.610 --> 01:39:48.090
+hardcore.ai.30x. cs: Pero ahora esa campana se invierte
+
+917
+01:39:48.860 --> 01:40:02.420
+hardcore.ai.30x. cs: Ahora, donde mayor su esfuerzo se hace es en la especificación. Luego en la construcción baja, se va al abajo abajo abajo porque tenemos agentes que hacen el software por nosotros y después vuelve y sube.
+
+918
+01:40:02.680 --> 01:40:06.140
+hardcore.ai.30x. cs: porque nosotros tenemos que asegurarnos de que esa vaina está bien.
+
+919
+01:40:06.460 --> 01:40:16.809
+hardcore.ai.30x. cs: Pero esta última que está aquí, eso de que sube al final es lo que eventualmente va a ir bajando, bajando, bajando, bajando.
+
+920
+01:40:16.950 --> 01:40:22.000
+hardcore.ai.30x. cs: porque nosotros nos vamos a convertir en el cuello de botella para hacerlos
+
+921
+01:40:22.470 --> 01:40:27.989
+hardcore.ai.30x. cs: los reviews de los pull requests y eventualmente vamos a empezar a confiar
+
+922
+01:40:28.570 --> 01:40:32.189
+hardcore.ai.30x. cs: incluso en los públicos, siendo que en este momento.
+
+923
+01:40:32.350 --> 01:40:34.470
+hardcore.ai.30x. cs: pues todavía no, no pasa eso.
+
+924
+01:40:34.790 --> 01:40:36.680
+hardcore.ai.30x. cs: pero en muchas partes ya está pasando.
+
+925
+01:40:39.160 --> 01:40:43.590
+hardcore.ai.30x. cs: Y eso es todo por hoy buenísimo.
+
+926
+01:40:44.730 --> 01:40:47.440
+hardcore.ai.30x. cs: Espero que les haya servido chicos
+
+927
+01:40:48.100 --> 01:40:52.390
+hardcore.ai.30x. cs: y no se olviden, por favor, al final de darnos el feedback.
+
+928
+01:40:52.580 --> 01:40:53.430
+hardcore.ai.30x. cs: En cuero.
+
+929
+01:40:53.430 --> 01:40:56.699
+hardcore.ai.30x. cs: En la encuesta. En la encuesta que Andrea
+
+930
+01:40:57.040 --> 01:41:02.420
+hardcore.ai.30x. cs: les dejo, Ok, el material de la clase de mañana
+
+931
+01:41:02.680 --> 01:41:06.050
+hardcore.ai.30x. cs: se los voy a poner. Bueno, ahorita ya.
+
+932
+01:41:06.370 --> 01:41:12.529
+hardcore.ai.30x. cs: Creo que alcance para mañana temprano, lo van a encontrar para que le puedan dar una revisada
+
+933
+01:41:13.900 --> 01:41:16.580
+hardcore.ai.30x. cs: en cualquier hora del día si quiere.
+
+934
+01:41:16.840 --> 01:41:21.390
+hardcore.ai.30x. cs: para que vayan con un poquito más de contexto a la clase de mañana, nos veremos.
+
+935
+01:41:22.890 --> 01:41:23.790
+Sebastian Jaramillo: Gracias.
+
+936
+01:41:23.790 --> 01:41:25.310
+Sanda Guaical Serrano: Qué? Bueno.
+
+937
+01:41:25.310 --> 01:41:26.510
+Carlos Garcia: De Francia.
+
+938
+01:41:26.510 --> 01:41:27.010
+JULIAN MONSALVE: De con.
+
+939
+01:41:29.140 --> 01:41:30.769
+Jonathan Ordoñez Gómez: Hasta luego. Gracias.
+
+940
+01:41:31.250 --> 01:41:32.029
+hardcore.ai.30x. cs: Chao, chao.
+
